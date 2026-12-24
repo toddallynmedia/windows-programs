@@ -7,7 +7,21 @@ Small programs for Windows 10 and 11. Each one is a single .exe: download it and
 
 The programs are not code-signed, so Windows may show "Windows protected your PC" the first time you run one. If you trust it, choose **More info**, then **Run anyway**. To check a download, compare it with [SHA256SUMS.txt](https://github.com/toddallynmedia/windows-programs/releases/download/programs/SHA256SUMS.txt).
 
-**33 programs**
+**43 programs**
+
+## Calculators & Converters
+
+### Date & Age Calculator
+
+Date & Age Calculator works out an exact age in years, months and days, with total days, weeks and the next birthday. It also measures the time between two dates, including business days and weekend days, and adds or subtracts years, months, weeks, days or business days from a date. Business days are Monday to Friday; public holidays are not counted out.
+
+**[Download Date-Age-Calculator.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Date-Age-Calculator.exe)** - version 1.102, 154 KB
+
+### Unit Converter
+
+Unit Converter converts between units of length, weight, volume, temperature, area, speed, time, digital storage, energy, power, pressure, angle and fuel economy. Type a number to see the result, plus the same value in every other unit of that kind. Swap the two units with one click and copy any answer.
+
+**[Download Unit-Converter.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Unit-Converter.exe)** - version 1.102, 158 KB
 
 ## Developer Tools
 
@@ -218,6 +232,56 @@ Text Case Converter changes pasted text into the style you need: UPPERCASE, lowe
 Word Counter counts words, characters, sentences, paragraphs and lines as you type or paste, and estimates reading and speaking time. It also shows unique words, the longest word and your most used words, counts just the part you select, opens text files, and copies the figures to the clipboard.
 
 **[Download Word-Counter.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Word-Counter.exe)** - version 1.102, 152 KB
+
+## Web & Content Tools
+
+### Contrast Checker
+
+Contrast Checker tests whether a text color is readable on a background color under the WCAG 2.1 accessibility levels. You see the ratio, a live preview and a pass or fail for each level, with nearby colors that would pass if yours does not. Paste a list to check a whole palette at once.
+
+**[Download Contrast-Checker.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Contrast-Checker.exe)** - version 1.102, 174 KB
+
+### Domain Name Idea Generator
+
+Domain Name Idea Generator turns a few words into many domain name ideas, adding your choice of words before and after and the endings you want, and ranks them by length and ease of saying. It can look up which names point to a website or server. A name with nothing found is not necessarily free, so always confirm with a domain registrar.
+
+**[Download Domain-Name-Idea-Generator.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Domain-Name-Idea-Generator.exe)** - version 1.103, 174 KB
+
+### Email Signature Generator
+
+Email Signature Generator builds a tidy email signature from your details, logo, social links and disclaimer, with three layouts and your choice of color and font. Copy it straight into Outlook, Gmail, Word or Thunderbird, or take the HTML code or plain text. A logo must already be on the web, and it is worth sending yourself a test email.
+
+**[Download Email-Signature-Generator.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Email-Signature-Generator.exe)** - version 1.102, 205 KB
+
+### Keyword Density Analyzer
+
+Keyword Density Analyzer counts how often words and two or three word phrases appear in pasted text, a file or a web page. It shows each one's share of the text, flags words used more than a limit you set, and for web pages shows whether a keyword is in the title, description or headings. Results can be saved or copied to a spreadsheet.
+
+**[Download Keyword-Density-Analyzer.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Keyword-Density-Analyzer.exe)** - version 1.102, 212 KB
+
+### Meta Tag Generator
+
+Meta Tag Generator writes the title, description, social sharing and other tags for your web page, ready to paste into it. Sample cards show how the page may look in Google, Facebook and X, and a checker points out text that is too long, missing images and bad addresses. It can also read the tags from an existing page or HTML file so you can improve them.
+
+**[Download Meta-Tag-Generator.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Meta-Tag-Generator.exe)** - version 1.102, 220 KB
+
+### Robots and Htaccess Generator
+
+Robots and Htaccess Generator builds robots.txt and .htaccess files from checkboxes. Block chosen folders or AI training crawlers, set up redirects, security headers, compression and caching, and check an existing robots.txt for mistakes or test which pages it blocks. The .htaccess file is for Apache and LiteSpeed servers only, so keep a copy of your old one before replacing it.
+
+**[Download Robots-and-Htaccess-Generator.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Robots-and-Htaccess-Generator.exe)** - version 1.102, 210 KB
+
+### SEO Page Checker
+
+SEO Page Checker examines one web page for common search engine problems and gives it a score out of 100. It checks the title, description, headings, images, links, social tags and more, explains in plain words how to fix each item, and can save the report. It reads the page as the server sends it, so content added later by JavaScript is not seen, and no score can promise a search ranking.
+
+**[Download SEO-Page-Checker.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/SEO-Page-Checker.exe)** - version 1.102, 224 KB
+
+### UTM Link Builder
+
+UTM Link Builder makes campaign-tracking links for one web address or a whole list at once. It tidies your source, medium and campaign names, keeps anything already in the address, replaces old tracking tags and can read the tags back from a link you paste. Save links to a history and export it as a spreadsheet file.
+
+**[Download UTM-Link-Builder.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/UTM-Link-Builder.exe)** - version 1.102, 169 KB
 
 ---
 
