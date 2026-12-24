@@ -7,7 +7,7 @@ Small programs for Windows 10 and 11. Each one is a single .exe: download it and
 
 The programs are not code-signed, so Windows may show "Windows protected your PC" the first time you run one. If you trust it, choose **More info**, then **Run anyway**. To check a download, compare it with [SHA256SUMS.txt](https://github.com/toddallynmedia/windows-programs/releases/download/programs/SHA256SUMS.txt).
 
-**43 programs**
+**53 programs**
 
 ## Calculators & Converters
 
@@ -209,11 +209,53 @@ Startup Manager shows what starts when your PC does, from start-up entries and f
 
 ## Text & Writing Tools
 
+### Clipboard History Manager
+
+Clipboard History Manager keeps your last 500 copies of text, files and some pictures, so you can paste something from earlier. Press a hotkey, type to search, and pin the items you use often. The history is saved encrypted on your PC. It can hold anything you copy, so pause it or delete items when you copy something private.
+
+**[Download Clipboard-History-Manager.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Clipboard-History-Manager.exe)** - version 1.102, 185 KB
+
+### Dummy Data Generator
+
+Dummy Data Generator makes placeholder data for mockups and testing: names, addresses, emails, phone numbers and more, as CSV, tab separated, JSON or SQL, plus lorem ipsum text. Emails and phone numbers use ranges set aside for examples, so they reach nobody. Addresses and phone numbers are in United States style.
+
+**[Download Dummy-Data-Generator.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Dummy-Data-Generator.exe)** - version 1.102, 176 KB
+
+### Encoding & Line-Ending Converter
+
+Encoding & Line-Ending Converter changes text files between UTF-8, UTF-16 and ANSI, and between Windows, Unix and old Mac line endings, one file or many at once. Each file shows what will happen before you confirm, originals are kept so you can undo, and binary files are skipped.
+
+**[Download Encoding-Line-Ending-Converter.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Encoding-Line-Ending-Converter.exe)** - version 1.102, 178 KB
+
+### Find & Replace in Files
+
+Find & Replace in Files changes text across every file in a folder, after showing you exactly what will change. Search plain text or with regular expressions, check each changed line before and after, and untick any file you want left alone. Each file is backed up before it is changed, so the last five replaces can be undone. Word, Excel, PDF and other binary files are skipped.
+
+**[Download Find-Replace-in-Files.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Find-Replace-in-Files.exe)** - version 1.102, 186 KB
+
+### Focus Writer
+
+Focus Writer is a quiet, full-screen page for writing, with a daily word goal, five color themes and optional typewriter sounds. It works with plain text files and keeps a recovery copy while you type in case of a crash. Press Ctrl+S to save your work to its own file.
+
+**[Download Focus-Writer.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Focus-Writer.exe)** - version 1.102, 175 KB
+
+### Line Tools
+
+Line Tools tidies a list of lines in one pass: trim spaces, remove blank and duplicate lines, sort, reverse, shuffle, number, and add text before or after each line. The result updates as you tick the boxes, ready to copy or save, and your original file is left alone unless you choose to save over it.
+
+**[Download Line-Tools.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Line-Tools.exe)** - version 1.102, 171 KB
+
 ### Markdown Studio
 
 Markdown Studio lets you write Markdown on one side and see the finished page on the other as you type. Buttons and shortcuts add headings, bold, lists, links and code, and your document can be exported as a web page or as a PDF with page numbers. The preview never fetches anything from the internet, and scripts inside a document are shown as text rather than run.
 
 **[Download Markdown-Studio.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Markdown-Studio.exe)** - version 1.102, 209 KB
+
+### Offline Spell & Grammar Checker
+
+Offline Spell & Grammar Checker underlines spelling mistakes, common grammar slips and wordy phrases, without using the internet. Choose from suggestions, ignore words, and keep your own dictionaries. Spelling uses the checker built into Windows; the grammar and style rules are a simple set for English and will not catch everything.
+
+**[Download Offline-Spell-Grammar-Checker.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Offline-Spell-Grammar-Checker.exe)** - version 1.103, 206 KB
 
 ### Quick Editor
 
@@ -221,11 +263,29 @@ Quick Editor is a tabbed text editor that remembers what you had open, including
 
 **[Download Quick-Editor.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Quick-Editor.exe)** - version 1.102, 276 KB
 
+### Snippet Library
+
+Snippet Library keeps your reusable text and code in one searchable place, with titles, tags and favorites. Copy any snippet with one click, and export the library to move it to another PC. Everything stays on your computer. Snippets are not encrypted, so do not keep passwords in them.
+
+**[Download Snippet-Library.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Snippet-Library.exe)** - version 1.102, 180 KB
+
 ### Text Case Converter
 
 Text Case Converter changes pasted text into the style you need: UPPERCASE, lowercase, Title Case, Sentence case, camelCase, PascalCase, snake_case, kebab-case, CONSTANT_CASE, web address slugs and more. The result updates as you type, ready to copy or to feed back in for another change.
 
 **[Download Text-Case-Converter.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Text-Case-Converter.exe)** - version 1.102, 150 KB
+
+### Text Diff Viewer
+
+Text Diff Viewer compares two texts or files side by side and highlights what was added, removed, changed or moved, down to the words. Jump from one difference to the next, ignore capitals or spacing, and save the result as a patch file or a web page. The files you compare are never changed.
+
+**[Download Text-Diff-Viewer.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Text-Diff-Viewer.exe)** - version 1.102, 238 KB
+
+### Text Expander
+
+Text Expander replaces a short abbreviation you type with the full phrase or template, including the date, time or clipboard text. It has to watch the keyboard to do this, but nothing you type is saved or sent anywhere. You can exclude programs such as your password manager, and it does not work in programs run as administrator.
+
+**[Download Text-Expander.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Text-Expander.exe)** - version 1.102, 190 KB
 
 ### Word Counter
 
