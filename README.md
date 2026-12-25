@@ -7,7 +7,7 @@ Small programs for Windows 10 and 11. Each one is a single .exe: download it and
 
 The programs are not code-signed, so Windows may show "Windows protected your PC" the first time you run one. If you trust it, choose **More info**, then **Run anyway**. To check a download, compare it with [SHA256SUMS.txt](https://github.com/toddallynmedia/windows-programs/releases/download/programs/SHA256SUMS.txt).
 
-**53 programs**
+**73 programs**
 
 ## Calculators & Converters
 
@@ -155,11 +155,53 @@ Similar Photo Finder finds pictures that look alike, not just exact copies: the 
 
 ## Productivity & Time
 
+### Daily Planner
+
+Daily Planner lets you plan each day in time blocks you drag into place and stretch, with three priorities and notes for the day. A week view shows the days together, unfinished items can be brought forward from the last planned day, and a day or a week can be printed. Your plans stay on your PC.
+
+**[Download Daily-Planner.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Daily-Planner.exe)** - version 1.102, 222 KB
+
+### Desktop Sticky Notes
+
+Desktop Sticky Notes puts coloured notes anywhere on your screen, keeps them on top if you like, hides and brings them back, and reopens each one where you left it. You can search all your notes and save them to a text file. Notes are kept on your PC (not encrypted) and nothing is sent anywhere.
+
+**[Download Desktop-Sticky-Notes.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Desktop-Sticky-Notes.exe)** - version 1.102, 208 KB
+
+### Habit Tracker
+
+Habit Tracker shows day by day whether you did the habits you want to build, on a board you tick by mouse or keyboard. Habits can repeat every day, on chosen weekdays or a number of times each week, and can be counted, such as glasses of water. It works out streaks and success rates, shows a month calendar and a 12-week bar chart, exports to CSV and keeps everything in a small file on your PC.
+
+**[Download Habit-Tracker.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Habit-Tracker.exe)** - version 1.103, 212 KB
+
 ### Pomodoro Timer
 
 Pomodoro Timer splits your work into focus sessions with short and long breaks, shown on a large countdown ring. Set the lengths you like, start the next phase automatically if you wish, get a sound and a notice when time is up, keep the window on top, and see your sessions for today and the last seven days.
 
 **[Download Pomodoro-Timer.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Pomodoro-Timer.exe)** - version 1.102, 152 KB
+
+### Quick Launcher
+
+Quick Launcher opens a search box from anywhere with a hotkey: type a few letters to start a program from the Start menu, your own items or files in folders you choose. It learns what you pick, searches the web by a short word, opens web addresses and paths and works out simple sums. It can start with Windows if you tick that, and keeps its record of what you open on your PC, where you can clear it.
+
+**[Download Quick-Launcher.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Quick-Launcher.exe)** - version 1.102, 227 KB
+
+### Reminder To-Do List
+
+Reminder To-Do List keeps tasks with due dates, optional times, priorities, lists and notes, repeating daily, on weekdays, weekly, fortnightly, monthly or yearly. A reminder window offers Done and Snooze 1 hour, and views show what is to do, due today, overdue or done. Reminders appear only while the program is running, and your tasks stay on your PC.
+
+**[Download Reminder-To-Do-List.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Reminder-To-Do-List.exe)** - version 1.102, 212 KB
+
+### Time Tracker
+
+Time Tracker times your work against clients and projects with start and stop, keeps timing while the program is closed and lets you add or correct entries by hand. A weekly report shows each project by day with rates and amounts, optional rounding to 6, 15 or 30 minutes, CSV export and printing. Your data stays on your PC.
+
+**[Download Time-Tracker.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Time-Tracker.exe)** - version 1.102, 220 KB
+
+### Timer & Stopwatch Suite
+
+Timer & Stopwatch Suite runs several countdown timers at once, saves the ones you use often for cooking or workouts and times laps with a stopwatch. Timers keep going while the program is minimized and stop if you close it, after asking. Your saved timers stay on your PC.
+
+**[Download Timer-Stopwatch-Suite.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Timer-Stopwatch-Suite.exe)** - version 1.102, 210 KB
 
 ## Security & Privacy
 
@@ -171,11 +213,41 @@ Password Generator creates strong random passwords and can keep your logins in a
 
 ## System Utilities & Maintenance
 
+### Boot Time Analyzer
+
+Boot Time Analyzer shows every start-up Windows remembers with its kind and times, times sign-in to desktop and can note it at each sign-in if you choose. Run as administrator it also shows Windows' own list of what delayed start-up, where Windows has recorded one. Startup programs can be switched off and on again the same way Task Manager does it, and are never removed.
+
+**[Download Boot-Time-Analyzer.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Boot-Time-Analyzer.exe)** - version 1.102, 227 KB
+
+### Cleanup Scheduler
+
+Cleanup Scheduler runs the cleanup jobs you choose every day, week or month, or only when you press Run. A job can clear selected clutter and old files in a folder of your own, runs without a window even when the program is shut, and records what each run freed. Files from your own folder go to the Recycle Bin, while caches and temporary files are deleted for good; drive roots, system folders, your profile and Documents themselves are refused.
+
+**[Download Cleanup-Scheduler.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Cleanup-Scheduler.exe)** - version 1.102, 228 KB
+
+### Context Menu Editor
+
+Context Menu Editor lets you add your own right-click entries for files, folders, folder space and drives, then edit, reorder or delete them. You can also hide any entry without removing it, block add-ons that programs put in the menu and back up the menu settings to a .reg file. Your entries are added for your account only, and entries made by programs can be hidden but never deleted or edited.
+
+**[Download Context-Menu-Editor.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Context-Menu-Editor.exe)** - version 1.102, 202 KB
+
+### Driver Backup Tool
+
+Driver Backup Tool lists the drivers that have been added to Windows with their maker, kind, version and date, backs up the ones you tick into a folder each, and restores every driver in a backup folder, using Windows' own pnputil. The list can be saved as CSV. Backing up only copies; backing up and restoring need it to be run as administrator, and drivers that come with Windows are not included.
+
+**[Download Driver-Backup-Tool.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Driver-Backup-Tool.exe)** - version 1.102, 190 KB
+
 ### Environment Variable Editor
 
 Environment Variable Editor is a friendlier way to add, change and delete Windows environment variables, for you or, with administrator rights, for everyone. PATH and similar lists are edited one folder at a time, with missing and repeated folders marked. A backup of all variables is made before every change, so it can be restored.
 
 **[Download Environment-Variable-Editor.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Environment-Variable-Editor.exe)** - version 1.102, 186 KB
+
+### Event Log Explorer
+
+Event Log Explorer reads any Windows event log or a saved .evtx file and filters it by level, time, event number, source and words. It summarises problems by where they come from, keeps saved searches, shows the raw XML and copies or exports to CSV. It only reads logs and never changes or clears them; the Security log needs it to be run as administrator.
+
+**[Download Event-Log-Explorer.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Event-Log-Explorer.exe)** - version 1.102, 214 KB
 
 ### File Association Manager
 
@@ -183,17 +255,47 @@ File Association Manager lists every file type with the program that opens it an
 
 **[Download File-Association-Manager.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/File-Association-Manager.exe)** - version 1.102, 197 KB
 
+### Hosts File Editor
+
+Hosts File Editor adds, changes, switches off or removes entries in the Windows hosts file, or blocks a site by pointing it nowhere, while keeping other lines and comments as they were. A backup is made before every save so the last one can be put back, and it will not save over changes made by something else since the file was opened. Saving the real file needs it to be run as administrator.
+
+**[Download Hosts-File-Editor.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Hosts-File-Editor.exe)** - version 1.102, 176 KB
+
 ### Junk File Cleaner
 
 Junk File Cleaner looks through temporary folders, browser caches, thumbnails, crash dumps and error reports, and shows every file and its size before anything is deleted. You can keep recent files and save the list. What you clean is deleted for good, the Recycle Bin is emptied only if you tick it, and files in use are skipped.
 
 **[Download Junk-File-Cleaner.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Junk-File-Cleaner.exe)** - version 1.102, 192 KB
 
+### PC Tune-Up Suite
+
+PC Tune-Up Suite checks clutter, startup programs, disks and updates with one button and says what is worth doing. It can clear temporary files and caches after asking, switch startup programs off and back on, open Windows' own tools for disks and updates, and save a report. Checking changes nothing, and updates are only looked up, never installed.
+
+**[Download PC-Tune-Up-Suite.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/PC-Tune-Up-Suite.exe)** - version 1.103, 208 KB
+
+### Power Plan Switcher
+
+Power Plan Switcher changes your Windows power plan from its window, from the icon by the clock or with Ctrl+Alt+1 to 9 if you turn that on. You can make your own copies of a plan and set how long before the screen turns off and the PC sleeps. The plans that come with Windows and the plan in use cannot be deleted, and it asks before changing times or deleting.
+
+**[Download Power-Plan-Switcher.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Power-Plan-Switcher.exe)** - version 1.102, 184 KB
+
 ### Process Manager Pro
 
 Process Manager Pro shows every running process as a tree or a list, with processor, memory, thread and handle figures and live graphs. End a process or its whole family, change priority, see the files a process has loaded, and set rules that end or slow a program while the manager is open. Windows' own processes are protected, and ending anything asks first.
 
 **[Download Process-Manager-Pro.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Process-Manager-Pro.exe)** - version 1.102, 234 KB
+
+### Restore Point Manager
+
+Restore Point Manager is a simple screen for System Restore points: see them, make a named one before a risky change and delete ones you no longer want, with a warning if you are about to delete them all. It also opens Windows' own System Restore and System Protection screens. It needs to be run as administrator with System Protection switched on, and deleted restore points cannot be got back.
+
+**[Download Restore-Point-Manager.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Restore-Point-Manager.exe)** - version 1.102, 176 KB
+
+### Scheduled Task Manager
+
+Scheduled Task Manager is an easier front end to Windows Task Scheduler: all your tasks in plain words with search and filters, one click to enable or disable, run, stop or delete, a history of runs and a simple way to make a new task. A copy is saved before a task is deleted, Windows' own tasks cannot be deleted and a new task never replaces an existing one. Some tasks need it to be run as administrator.
+
+**[Download Scheduled-Task-Manager.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Scheduled-Task-Manager.exe)** - version 1.102, 230 KB
 
 ### Service Manager
 
@@ -206,6 +308,18 @@ Service Manager lists the Windows services on your PC, with plain-English descri
 Startup Manager shows what starts when your PC does, from start-up entries and folders to sign-in tasks and services. Turn an item off and back on using the same switch as Task Manager, delay your own programs until after sign-in, undo your changes and spot entries whose file is missing. Nothing is uninstalled. Start-up impact ratings appear when it is run as administrator.
 
 **[Download Startup-Manager.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Startup-Manager.exe)** - version 1.102, 198 KB
+
+### Uninstaller Plus
+
+Uninstaller Plus lists your installed programs with maker, version, date and size, runs each program's own uninstaller and then looks for leftover folders, shortcuts and registry keys for you to tick. Leftover folders go to the Recycle Bin and registry keys are saved to a .reg file before removal, while system folders and folders holding another program are never offered. It can also remove entries whose uninstaller has gone and save the list as CSV.
+
+**[Download Uninstaller-Plus.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Uninstaller-Plus.exe)** - version 1.103, 213 KB
+
+### Windows Update Controller
+
+Windows Update Controller pauses Windows updates up to a date of your choice (up to 35 days) and resumes them, sets the hours in which Windows will not restart, shows what is waiting and lists your update history with search, a failures-only view and CSV export. It writes the same settings the Windows Update page writes and downloads and installs nothing itself. Pausing and setting hours need it to be run as administrator.
+
+**[Download Windows-Update-Controller.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Windows-Update-Controller.exe)** - version 1.102, 204 KB
 
 ## Text & Writing Tools
 
@@ -262,6 +376,12 @@ Offline Spell & Grammar Checker underlines spelling mistakes, common grammar sli
 Quick Editor is a tabbed text editor that remembers what you had open, including unsaved text. It colours 15 kinds of files, finds and replaces with regular expressions, sorts and tidies lines, keeps each file's encoding and line endings, and can save automatically. It warns you when another program has changed a file you are working on.
 
 **[Download Quick-Editor.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Quick-Editor.exe)** - version 1.102, 276 KB
+
+### Rhyme & Synonym Finder
+
+Rhyme & Synonym Finder is an offline rhyming dictionary and thesaurus for writers, songwriters and poets. Look up rhymes grouped by number of syllables, near rhymes and synonyms, narrow the list to fit a line, hide most names and abbreviations, then double-click a word to follow it or copy it into your work. Both word lists are built in, so nothing you look up leaves your PC.
+
+**[Download Rhyme-Synonym-Finder.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Rhyme-Synonym-Finder.exe)** - version 1.102, 10133 KB
 
 ### Snippet Library
 
