@@ -2863,19 +2863,19 @@ PDF Extractor pulls the text, pictures, single pages, chosen pages or page image
 
 ### PDF Merger & Splitter
 
-PDF Merger & Splitter combines PDFs in any order with chosen pages, or splits one by page, range or bookmark, without losing quality and without changing the originals. Password-protected PDFs cannot be opened.
+PDF Merger & Splitter combines PDFs in any order with chosen pages, or splits one by page, range or bookmark, without losing quality and without changing the originals. Password-protected PDFs open when you give the password, and the new files have no password.
 
-**What's new in 1.102:** First public release.
+**What's new in 2.000:** Opens password-protected PDFs when you give the password.
 
-**[Download PDF-Merger-Splitter.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/PDF-Merger-Splitter.exe)** - version 1.102, 239 KB
+**[Download PDF-Merger-Splitter.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/PDF-Merger-Splitter.exe)** - version 2.000, 250 KB
 
 ### PDF Page Organizer
 
-PDF Page Organizer shows every page as a small picture so you can drag, rotate, delete and insert pages, or save just the ones you select. Nothing changes on disk until you save, and it will not save over the original.
+PDF Page Organizer shows every page as a small picture so you can drag, rotate, delete and insert pages, or save just the ones you select. Nothing changes on disk until you save, and it will not save over the original. Password-protected PDFs open when you give the password.
 
-**What's new in 1.102:** First public release.
+**What's new in 2.000:** Opens password-protected PDFs when you give the password.
 
-**[Download PDF-Page-Organizer.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/PDF-Page-Organizer.exe)** - version 1.102, 235 KB
+**[Download PDF-Page-Organizer.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/PDF-Page-Organizer.exe)** - version 2.000, 247 KB
 
 ### PDF Protect & Unlock
 
