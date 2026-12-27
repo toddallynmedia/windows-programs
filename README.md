@@ -1867,11 +1867,11 @@ Layered Photo Editor edits pictures with layers, masks, brushes, selections, adj
 
 ### Lightweight IDE
 
-Lightweight IDE edits code with a project tree, find, run and build commands and a Git page. It has no step-by-step debugger or code completion, and Git must be installed separately.
+Lightweight IDE edits code with a project tree, find, code suggestions, run and build commands and a Git page, and steps through Python and JavaScript programs with breakpoints and variable values. Python, Node.js and Git are installed separately.
 
-**What's new in 1.101:** First public release.
+**What's new in 2.000:** Adds a step-by-step debugger for Python and JavaScript, and code suggestions as you type.
 
-**[Download Lightweight-IDE.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Lightweight-IDE.exe)** - version 1.101, 240 KB
+**[Download Lightweight-IDE.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Lightweight-IDE.exe)** - version 2.000, 322 KB
 
 ### Media Production Hub
 
