@@ -7,7 +7,169 @@ Small programs for Windows 10 and 11. Each one is a single .exe: download it and
 
 The programs are not code-signed, so Windows may show "Windows protected your PC" the first time you run one. If you trust it, choose **More info**, then **Run anyway**. To check a download, compare it with [SHA256SUMS.txt](https://github.com/toddallynmedia/windows-programs/releases/download/programs/SHA256SUMS.txt).
 
-**178 programs**
+**472 programs**
+
+## AI & Smart Tools
+
+### AI Chat Desktop Client
+
+AI Chat Desktop Client keeps your conversations with AI models in folders with search and export. It needs your own Claude API key, billed to you, or a model running on your PC.
+
+**What's new in 1.101:** First public release.
+
+**[Download AI-Chat-Desktop-Client.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/AI-Chat-Desktop-Client.exe)** - version 1.101, 226 KB
+
+### Alt Text Generator
+
+Alt Text Generator writes descriptions and captions for whole folders of pictures, asking before anything is sent. It needs your own Claude API key or a local model that can see pictures.
+
+**What's new in 1.101:** First public release.
+
+**[Download Alt-Text-Generator.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Alt-Text-Generator.exe)** - version 1.101, 223 KB
+
+### Article & PDF Summarizer
+
+Article & PDF Summarizer condenses documents and web pages to a sentence, paragraph or key points, with a quick on-PC method or AI using your own key or a local model. Scanned PDFs cannot be read.
+
+**What's new in 1.101:** First public release.
+
+**[Download Article-PDF-Summarizer.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Article-PDF-Summarizer.exe)** - version 1.101, 282 KB
+
+### Batch AI Processor
+
+Batch AI Processor runs your instruction over every row of a spreadsheet and saves the answers in a new column of a new file. It needs your own Claude API key or a model on your PC.
+
+**What's new in 1.101:** First public release.
+
+**[Download Batch-AI-Processor.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Batch-AI-Processor.exe)** - version 1.101, 248 KB
+
+### Code Explainer
+
+Code Explainer explains, reviews or comments pasted code in plain English without running it. It needs your own Claude API key or a model on your PC, and answers can be wrong.
+
+**What's new in 1.101:** First public release.
+
+**[Download Code-Explainer.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Code-Explainer.exe)** - version 1.101, 222 KB
+
+### Email Draft Helper
+
+Email Draft Helper turns rough points into a polished email in your tone for you to check and send. It needs your own Claude API key or a model on your PC, and never sends anything itself.
+
+**What's new in 1.101:** First public release.
+
+**[Download Email-Draft-Helper.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Email-Draft-Helper.exe)** - version 1.101, 222 KB
+
+### Local Document Q&A
+
+Local Document Q&A searches your own files and shows the best passages, and can have AI answer with the passages cited. AI answers need your own Claude API key or a model on your PC; scanned PDFs cannot be read.
+
+**What's new in 1.101:** First public release.
+
+**[Download Local-Document-Q-A.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Local-Document-Q-A.exe)** - version 1.101, 274 KB
+
+### Meeting Transcriber & Summarizer
+
+Meeting Transcriber & Summarizer records or imports meetings and finds decisions and action items, with optional AI notes. Windows transcription is only rough; tell people before you record them.
+
+**What's new in 1.101:** First public release.
+
+**[Download Meeting-Transcriber-Summarizer.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Meeting-Transcriber-Summarizer.exe)** - version 1.101, 232 KB
+
+### Prompt Library Manager
+
+Prompt Library Manager keeps your AI prompts with tags, search, earlier versions and fill-in blanks, and copies them with a click. It does not talk to any AI service.
+
+**What's new in 1.102:** First public release.
+
+**[Download Prompt-Library-Manager.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Prompt-Library-Manager.exe)** - version 1.102, 244 KB
+
+### Review & Feedback Analyzer
+
+Review & Feedback Analyzer reads customer comments and shows mood, themes and common complaints, with charts and reports. Its word lists are English only and miss sarcasm; AI summaries are optional.
+
+**What's new in 1.101:** First public release.
+
+**[Download Review-Feedback-Analyzer.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Review-Feedback-Analyzer.exe)** - version 1.101, 266 KB
+
+### Smart File Namer
+
+Smart File Namer suggests names for scanned and downloaded files from what is inside them, renames only what you tick and can undo. AI naming is optional and needs your own key or a local model.
+
+**What's new in 1.101:** First public release.
+
+**[Download Smart-File-Namer.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Smart-File-Namer.exe)** - version 1.101, 276 KB
+
+### Smart Photo Tagger
+
+Smart Photo Tagger adds searchable descriptions and tags to your photos without changing them, never naming people from their looks. Tagging needs your own Claude API key or a model on your PC.
+
+**What's new in 1.101:** First public release.
+
+**[Download Smart-Photo-Tagger.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Smart-Photo-Tagger.exe)** - version 1.101, 228 KB
+
+### Subtitle Translator
+
+Subtitle Translator translates SRT and VTT files into several languages with the timing kept. It needs your own Claude API key or a model on your PC; watch the result before publishing.
+
+**What's new in 1.101:** First public release.
+
+**[Download Subtitle-Translator.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Subtitle-Translator.exe)** - version 1.101, 229 KB
+
+### Text-to-Speech Reader
+
+Text-to-Speech Reader reads documents, web pages and clipboard text aloud with the voices installed in Windows and can save audio as a WAV file.
+
+**What's new in 1.101:** First public release.
+
+**[Download Text-to-Speech-Reader.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Text-to-Speech-Reader.exe)** - version 1.101, 256 KB
+
+### Translator
+
+Translator translates text, documents and subtitles with original and translation side by side, using your own fixed terms. It needs your own Claude API key or a model on your PC; there is no offline translation otherwise.
+
+**What's new in 1.101:** First public release.
+
+**[Download Translator.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Translator.exe)** - version 1.101, 274 KB
+
+### Video Title & Description Writer
+
+Video Title & Description Writer suggests titles, a description, tags and chapters from a script or transcript. AI ideas need your own Claude API key or a model on your PC.
+
+**What's new in 1.101:** First public release.
+
+**[Download Video-Title-Description-Writer.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Video-Title-Description-Writer.exe)** - version 1.101, 230 KB
+
+### Voice Assistant Launcher
+
+Voice Assistant Launcher opens programs, files and websites and finds files by voice or typed commands, using Windows speech recognition on your PC.
+
+**What's new in 1.101:** First public release.
+
+**[Download Voice-Assistant-Launcher.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Voice-Assistant-Launcher.exe)** - version 1.101, 210 KB
+
+### Voice Dictation
+
+Voice Dictation types what you say into its own pad or any program using the speech recognition built into Windows, with spoken punctuation and your own words. It is less accurate than newer online services.
+
+**What's new in 1.101:** First public release.
+
+**[Download Voice-Dictation.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Voice-Dictation.exe)** - version 1.101, 202 KB
+
+### Website Chatbot Builder
+
+Website Chatbot Builder turns your questions and answers into a chat button you can add to your website. The widget matches words, is not an AI, and everything in it is public.
+
+**What's new in 1.101:** First public release.
+
+**[Download Website-Chatbot-Builder.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Website-Chatbot-Builder.exe)** - version 1.101, 276 KB
+
+### Writing Rewriter
+
+Writing Rewriter polishes, shortens or rewrites text you select in any program when you press a hotkey. It needs your own Claude API key, billed to you, or a model running on your PC.
+
+**What's new in 1.101:** First public release.
+
+**[Download Writing-Rewriter.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Writing-Rewriter.exe)** - version 1.101, 236 KB
 
 ## Audio & Video
 
@@ -163,7 +325,525 @@ Webcam Recorder & Tester shows what your webcam sees with its real size and spee
 
 **[Download Webcam-Recorder-Tester.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Webcam-Recorder-Tester.exe)** - version 1.102, 222 KB
 
+## Automation & Scripting
+
+### Auto Clicker
+
+Auto Clicker clicks at a set speed, at the pointer or at a list of places, started and stopped with a hotkey or by pushing the pointer into a corner. Some games and programs forbid automatic clicking.
+
+**What's new in 1.102:** First public release.
+
+**[Download Auto-Clicker.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Auto-Clicker.exe)** - version 1.102, 204 KB
+
+### Auto Typer
+
+Auto Typer types saved text and form data into any window after a countdown, including values from a CSV or Excel file, and stops with F9 or if another window comes forward. Do not save passwords in it.
+
+**What's new in 1.101:** First public release.
+
+**[Download Auto-Typer.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Auto-Typer.exe)** - version 1.101, 226 KB
+
+### Clipboard Automation Rules
+
+Clipboard Automation Rules tidies or changes copied text automatically, such as trimming, changing case or removing link tracking, and can put back what you copied. A changed copy becomes plain text.
+
+**What's new in 1.101:** First public release.
+
+**[Download Clipboard-Automation-Rules.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Clipboard-Automation-Rules.exe)** - version 1.101, 218 KB
+
+### Command Launcher Menu
+
+Command Launcher Menu builds a popup menu of your programs, documents, folders, scripts and websites, opened by a key or from the icon by the clock.
+
+**What's new in 1.102:** First public release.
+
+**[Download Command-Launcher-Menu.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Command-Launcher-Menu.exe)** - version 1.102, 237 KB
+
+### Drop Folder Processor
+
+Drop Folder Processor saves recipes to resize, convert, rename or zip files, then runs one when you drop files on it. It makes new files and never changes the originals.
+
+**What's new in 1.101:** First public release.
+
+**[Download Drop-Folder-Processor.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Drop-Folder-Processor.exe)** - version 1.101, 198 KB
+
+### File Event Logger
+
+File Event Logger records files created, changed, renamed or deleted in the folders you choose, with search and export. It sees changes only while running and cannot say who made them.
+
+**What's new in 1.101:** First public release.
+
+**[Download File-Event-Logger.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/File-Event-Logger.exe)** - version 1.101, 242 KB
+
+### Folder Watcher
+
+Folder Watcher watches folders and copies, moves, renames, converts or runs a program on files as they arrive, keeping a log. It works only while it is open, and moves and renames cannot be undone.
+
+**What's new in 1.101:** First public release.
+
+**[Download Folder-Watcher.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Folder-Watcher.exe)** - version 1.101, 219 KB
+
+### Hotkey Manager
+
+Hotkey Manager gives a key combination to open a program, folder or website, type a piece of text or run a command. Do not store passwords as typed text, since the list is not encrypted.
+
+**What's new in 1.101:** First public release.
+
+**[Download Hotkey-Manager.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Hotkey-Manager.exe)** - version 1.101, 219 KB
+
+### Local Workflow Builder
+
+Local Workflow Builder lets you draw a flowchart of triggers, questions and actions that runs on your PC while the program is open, with a log. Read any workflow from someone else before running it.
+
+**What's new in 1.101:** First public release.
+
+**[Download Local-Workflow-Builder.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Local-Workflow-Builder.exe)** - version 1.101, 230 KB
+
+### Macro Recorder
+
+Macro Recorder records your mouse and keyboard while a red banner shows, then plays it back once, repeatedly or faster. A saved macro holds every key pressed, so never record passwords and only play macros you trust.
+
+**What's new in 1.101:** First public release.
+
+**[Download Macro-Recorder.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Macro-Recorder.exe)** - version 1.101, 206 KB
+
+### PowerShell Script Manager
+
+PowerShell Script Manager keeps your scripts in a library with an editor and boxes for their parameters, runs and schedules them and keeps a history. Do not pass passwords, since nothing is encrypted.
+
+**What's new in 1.101:** First public release.
+
+**[Download PowerShell-Script-Manager.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/PowerShell-Script-Manager.exe)** - version 1.101, 226 KB
+
+### Scheduled Email Sender
+
+Scheduled Email Sender sends a message with attachments at the date and time you pick through your own mail account. It must be open, your password is never written to disk, and services without app passwords will not work.
+
+**What's new in 1.101:** First public release.
+
+**[Download Scheduled-Email-Sender.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Scheduled-Email-Sender.exe)** - version 1.101, 222 KB
+
+### Screen Text Watcher
+
+Screen Text Watcher watches a rectangle of your screen for words, a color or any change, then shows a reminder, saves a picture or runs a program. It cannot see a locked screen or minimized window.
+
+**What's new in 1.101:** First public release.
+
+**[Download Screen-Text-Watcher.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Screen-Text-Watcher.exe)** - version 1.101, 220 KB
+
+### Shortcut Cheat Sheet Overlay
+
+Shortcut Cheat Sheet Overlay shows a sheet of keyboard shortcuts for the program in front when you press a key. Seven sheets are included and you can edit them or add your own.
+
+**What's new in 1.102:** First public release.
+
+**[Download Shortcut-Cheat-Sheet-Overlay.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Shortcut-Cheat-Sheet-Overlay.exe)** - version 1.102, 248 KB
+
+### System Event Notifier
+
+System Event Notifier pops up alerts for low battery, full drives, a busy processor, and drives, screens, power or network changes. You choose which and the limits.
+
+**What's new in 1.101:** First public release.
+
+**[Download System-Event-Notifier.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/System-Event-Notifier.exe)** - version 1.101, 214 KB
+
+### Task Scheduler Builder
+
+Task Scheduler Builder sets up Windows scheduled tasks in plain language, shows each as one sentence before creating it, and lists, runs, switches off or deletes the tasks made here.
+
+**What's new in 1.101:** First public release.
+
+**[Download Task-Scheduler-Builder.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Task-Scheduler-Builder.exe)** - version 1.101, 204 KB
+
+### USB Plug-in Actions
+
+USB Plug-in Actions runs a backup, copy or program when a chosen USB drive is plugged in, copying only new and changed files and never deleting. It must be running.
+
+**What's new in 1.101:** First public release.
+
+**[Download USB-Plug-in-Actions.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/USB-Plug-in-Actions.exe)** - version 1.101, 220 KB
+
+### Visual Batch Script Builder
+
+Visual Batch Script Builder lets you drag steps into a batch or PowerShell script, see the code as you build, then save or run it. It asks before running steps that delete or move files. Read a script before running it.
+
+**What's new in 1.101:** First public release.
+
+**[Download Visual-Batch-Script-Builder.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Visual-Batch-Script-Builder.exe)** - version 1.101, 210 KB
+
+### Web Page Change Monitor
+
+Web Page Change Monitor watches pages on a timer and alerts you with removed and added lines, obeying each site's rules. Only words are compared, and pages needing scripts or a sign-in will not work.
+
+**What's new in 1.101:** First public release.
+
+**[Download Web-Page-Change-Monitor.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Web-Page-Change-Monitor.exe)** - version 1.101, 259 KB
+
+### Window Automation Tool
+
+Window Automation Tool shows the buttons and boxes in another program's window and lets you build steps that fill, press and choose them by name. It asks before running and never fills password boxes.
+
+**What's new in 1.101:** First public release.
+
+**[Download Window-Automation-Tool.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Window-Automation-Tool.exe)** - version 1.101, 201 KB
+
+## Backup & Recovery
+
+### App Settings Backup
+
+App Settings Backup saves the settings of programs such as Notepad++, Visual Studio Code and OBS into one zip file and restores them, saving your current files first. Saved passwords are left out.
+
+**What's new in 1.101:** First public release.
+
+**[Download App-Settings-Backup.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/App-Settings-Backup.exe)** - version 1.101, 223 KB
+
+### Archive Browser
+
+Archive Browser looks inside ZIP and TAR style archives without unpacking them, previews files and extracts just what you need, refusing names that try to escape the chosen folder. It cannot open 7z or RAR.
+
+**What's new in 1.102:** First public release.
+
+**[Download Archive-Browser.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Archive-Browser.exe)** - version 1.102, 258 KB
+
+### Archive Manager
+
+Archive Manager makes ZIP, TAR and 7z archives and opens those and RAR, with AES-256 passwords and split pieces for ZIP. RAR archives can be opened but not made.
+
+**What's new in 1.101:** First public release.
+
+**[Download Archive-Manager.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Archive-Manager.exe)** - version 1.101, 240 KB
+
+### Backup Report Emailer
+
+Backup Report Emailer checks folders where backups land, shows which are late or missing and emails a summary on a schedule while it runs. A recent file does not prove a backup can be restored.
+
+**What's new in 1.102:** First public release.
+
+**[Download Backup-Report-Emailer.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Backup-Report-Emailer.exe)** - version 1.102, 218 KB
+
+### Backup Rotation Manager
+
+Backup Rotation Manager backs up folders to drives used in turn, keeping daily, weekly and monthly copies and removing old ones only when you agree.
+
+**What's new in 1.101:** First public release.
+
+**[Download Backup-Rotation-Manager.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Backup-Rotation-Manager.exe)** - version 1.101, 227 KB
+
+### Backup Verifier
+
+Backup Verifier compares a backup folder or zip with the originals and lists what is missing, damaged, changed or extra, and can save checksums to check again later. It only reads.
+
+**What's new in 1.101:** First public release.
+
+**[Download Backup-Verifier.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Backup-Verifier.exe)** - version 1.101, 222 KB
+
+### Bookmark Backup & Manager
+
+Bookmark Backup & Manager reads bookmarks from common browsers, merges, edits and removes duplicates, exports a file any browser can import and keeps dated backups. Browser files are only read.
+
+**What's new in 1.101:** First public release.
+
+**[Download Bookmark-Backup-Manager.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Bookmark-Backup-Manager.exe)** - version 1.101, 212 KB
+
+### Cloud Folder Sync
+
+Cloud Folder Sync keeps a folder on your PC matching one inside OneDrive, Dropbox or Google Drive, showing what it will do first and keeping both versions when both changed. The cloud app does the uploading.
+
+**What's new in 1.101:** First public release.
+
+**[Download Cloud-Folder-Sync.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Cloud-Folder-Sync.exe)** - version 1.101, 224 KB
+
+### Deleted File Scanner
+
+Deleted File Scanner lists deleted files on NTFS or FAT32 drives, previews some and recovers them to a different drive without writing to the searched one. Recovery is not guaranteed, especially on SSDs.
+
+**What's new in 1.101:** First public release.
+
+**[Download Deleted-File-Scanner.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Deleted-File-Scanner.exe)** - version 1.101, 205 KB
+
+### Disaster Recovery Planner
+
+Disaster Recovery Planner keeps your recovery steps, contacts, licence keys and backup places in one printable plan. The file is not encrypted, so do not put passwords in it, and print a copy.
+
+**What's new in 1.102:** First public release.
+
+**[Download Disaster-Recovery-Planner.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Disaster-Recovery-Planner.exe)** - version 1.102, 233 KB
+
+### Disk Imaging Utility
+
+Disk Imaging Utility copies a drive or disk into a compressed image with checksums that you can check, open as a virtual disk or write to a removable drive. It cannot restore the Windows drive of the running PC.
+
+**What's new in 1.101:** First public release.
+
+**[Download Disk-Imaging-Utility.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Disk-Imaging-Utility.exe)** - version 1.101, 228 KB
+
+### Email Backup Exporter
+
+Email Backup Exporter saves your mail as ordinary .eml files from a mail server, Thunderbird or mbox files, with search and export. Accounts that require a browser sign-in cannot be connected directly.
+
+**What's new in 1.101:** First public release.
+
+**[Download Email-Backup-Exporter.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Email-Backup-Exporter.exe)** - version 1.101, 216 KB
+
+### Encrypted Backup Vault
+
+Encrypted Backup Vault backs up folders with both contents and names encrypted, storing unchanged files once, and restores any earlier backup. If the password is lost, nothing can recover the data.
+
+**What's new in 1.101:** First public release.
+
+**[Download Encrypted-Backup-Vault.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Encrypted-Backup-Vault.exe)** - version 1.101, 244 KB
+
+### Game Save Backup
+
+Game Save Backup zips up save folders for the games you tick, can back up after a game saves and restores an older save. Many games keep saves elsewhere, so add those yourself.
+
+**What's new in 1.102:** First public release.
+
+**[Download Game-Save-Backup.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Game-Save-Backup.exe)** - version 1.102, 220 KB
+
+### Incremental Backup Engine
+
+Incremental Backup Engine makes full, incremental and differential backups as ordinary zip files with checksums, restores all or some files and checks a backup for damage.
+
+**What's new in 1.101:** First public release.
+
+**[Download Incremental-Backup-Engine.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Incremental-Backup-Engine.exe)** - version 1.101, 226 KB
+
+### Local File History
+
+Local File History keeps a compressed copy of every version of files in the folders you choose, so you can view or restore one. Versions are kept only while the program is open.
+
+**What's new in 1.101:** First public release.
+
+**[Download Local-File-History.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Local-File-History.exe)** - version 1.101, 232 KB
+
+### One-Click USB Backup
+
+One-Click USB Backup copies new and changed files from your chosen folders to a USB or external drive at the press of a button, without deleting anything from the backup.
+
+**What's new in 1.102:** First public release.
+
+**[Download One-Click-USB-Backup.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/One-Click-USB-Backup.exe)** - version 1.102, 214 KB
+
+### PC Migration Assistant
+
+PC Migration Assistant copies your folders and some app settings from an old PC to a new one by external drive and lists programs to reinstall. Programs and passwords are not moved.
+
+**What's new in 1.101:** First public release.
+
+**[Download PC-Migration-Assistant.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/PC-Migration-Assistant.exe)** - version 1.101, 223 KB
+
+### Phone Photo Importer
+
+Phone Photo Importer copies new photos and videos from a phone, card or folder into dated folders without duplicates. Nothing on the phone is changed or deleted.
+
+**What's new in 1.101:** First public release.
+
+**[Download Phone-Photo-Importer.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Phone-Photo-Importer.exe)** - version 1.101, 256 KB
+
+### Simple Backup Scheduler
+
+Simple Backup Scheduler copies chosen folders to another drive or network folder on demand or on a schedule while it is open, with a report you can email yourself. It does not send email by itself.
+
+**What's new in 1.101:** First public release.
+
+**[Download Simple-Backup-Scheduler.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Simple-Backup-Scheduler.exe)** - version 1.101, 229 KB
+
+## Business & Finance
+
+### Bookkeeping Suite
+
+Bookkeeping Suite is double-entry bookkeeping with a chart of accounts, bank file import, reconciliation and the main statements. One business and one currency; it does not work out tax, so have an accountant check your books.
+
+**What's new in 1.101:** First public release.
+
+**[Download Bookkeeping-Suite.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Bookkeeping-Suite.exe)** - version 1.101, 301 KB
+
+### Break-Even Analyzer
+
+Break-Even Analyzer finds the units and sales needed to cover your costs or reach a target profit, with what-if sliders and a profit table, for one product at a time.
+
+**What's new in 1.102:** First public release.
+
+**[Download Break-Even-Analyzer.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Break-Even-Analyzer.exe)** - version 1.102, 196 KB
+
+### Budget Planner
+
+Budget Planner plans each month with expected income and a limit for every category, with progress bars that warn when you near or pass a limit. Add entries by hand or import a bank file, and export a month.
+
+**What's new in 1.101:** First public release.
+
+**[Download Budget-Planner.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Budget-Planner.exe)** - version 1.101, 283 KB
+
+### Business Card Designer
+
+Business Card Designer lays out cards with your logo and colours and saves a print-shop PDF, a ten-per-sheet PDF or 300 dpi pictures. Printed colours can differ a little from the screen.
+
+**What's new in 1.101:** First public release.
+
+**[Download Business-Card-Designer.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Business-Card-Designer.exe)** - version 1.101, 270 KB
+
+### Client Manager
+
+Client Manager is a small CRM with contacts, deal stages, notes, follow-up dates and a pipeline chart. Saved email files can be dropped in and filed under the right client; it does not connect to your mailbox. Reminders show while it is open.
+
+**What's new in 1.101:** First public release.
+
+**[Download Client-Manager.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Client-Manager.exe)** - version 1.101, 284 KB
+
+### Expense Tracker
+
+Expense Tracker logs business expenses with category, payee and a copy of the receipt, imports bank CSV or Excel files without repeating rows, and shows monthly summaries with a chart and CSV export. Your data stays on this computer.
+
+**What's new in 1.101:** First public release.
+
+**[Download Expense-Tracker.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Expense-Tracker.exe)** - version 1.101, 280 KB
+
+### Freelance Rate Calculator
+
+Freelance Rate Calculator works out an hourly, day or project rate from the take-home pay you want, your costs, a tax rate and your billable hours. It is a starting point, not tax advice.
+
+**What's new in 1.102:** First public release.
+
+**[Download Freelance-Rate-Calculator.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Freelance-Rate-Calculator.exe)** - version 1.102, 196 KB
+
+### Invoice Generator
+
+Invoice Generator creates invoices with your details and logo, line items, tax, discounts and automatic numbering, to preview, print or save as PDF. Track which are paid or overdue and export the list. It does not send email or take payments.
+
+**What's new in 1.101:** First public release.
+
+**[Download Invoice-Generator.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Invoice-Generator.exe)** - version 1.101, 284 KB
+
+### Loan & Mortgage Calculator
+
+Loan & Mortgage Calculator shows the monthly payment, total interest, payoff month and schedule of a fixed-rate loan, and what extra payments would save. It is an estimate and leaves out taxes, insurance and fees.
+
+**What's new in 1.102:** First public release.
+
+**[Download Loan-Mortgage-Calculator.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Loan-Mortgage-Calculator.exe)** - version 1.102, 201 KB
+
+### Mileage Log
+
+Mileage Log records business trips with purpose, places and distance, totals each year and business share, and multiplies by the rate you enter. There is no GPS. Check the current rate and rules with your tax office.
+
+**What's new in 1.102:** First public release.
+
+**[Download Mileage-Log.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Mileage-Log.exe)** - version 1.102, 226 KB
+
+### Payroll Hours Calculator
+
+Payroll Hours Calculator totals regular hours, overtime and gross pay from shift times for each person, including overnight shifts. It does not work out taxes or deductions, and overtime law differs, so check your own rules before paying from these figures.
+
+**What's new in 1.102:** First public release.
+
+**[Download Payroll-Hours-Calculator.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Payroll-Hours-Calculator.exe)** - version 1.102, 204 KB
+
+### Point of Sale Lite
+
+Point of Sale Lite is a simple register for a small shop, with barcode lookup, discounts, tax, cash change, receipts and daily reports. It does not take card payments or drive a cash drawer, and runs one till.
+
+**What's new in 1.101:** First public release.
+
+**[Download Point-of-Sale-Lite.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Point-of-Sale-Lite.exe)** - version 1.101, 292 KB
+
+### Pricing & Margin Calculator
+
+Pricing & Margin Calculator works out a selling price from cost and margin, markup or profit, shows both with sales tax, and shows what a discount does to profit and how many more you would need to sell.
+
+**What's new in 1.102:** First public release.
+
+**[Download Pricing-Margin-Calculator.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Pricing-Margin-Calculator.exe)** - version 1.102, 199 KB
+
+### Proposal & Contract Filler
+
+Proposal & Contract Filler fills your templates, or your own Word files, with a client's details and saves them as Word, PDF or text. The starter templates are examples, not legal advice.
+
+**What's new in 1.101:** First public release.
+
+**[Download Proposal-Contract-Filler.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Proposal-Contract-Filler.exe)** - version 1.101, 362 KB
+
+### Quarterly Tax Estimator
+
+Quarterly Tax Estimator shows what to set aside for each US estimated tax date from your income, expenses and your own rates. It is an estimate, not tax advice, using one flat income tax rate.
+
+**What's new in 1.101:** First public release.
+
+**[Download Quarterly-Tax-Estimator.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Quarterly-Tax-Estimator.exe)** - version 1.101, 281 KB
+
+### Quote & Estimate Builder
+
+Quote & Estimate Builder builds itemized quotes from your own price list, with tax and discounts, to print or save as PDF, and turns an accepted quote into a numbered invoice. It keeps its own invoices, on this computer only.
+
+**What's new in 1.101:** First public release.
+
+**[Download Quote-Estimate-Builder.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Quote-Estimate-Builder.exe)** - version 1.101, 288 KB
+
+### Receipt Scanner & Organizer
+
+Receipt Scanner & Organizer reads the shop, date, total and tax from photos or scans of receipts using Windows' own text reader, and files copies by month and category with a summary chart. Check what it read, since faded or slanted receipts can be read wrongly. Pictures only, not PDF.
+
+**What's new in 1.101:** First public release.
+
+**[Download Receipt-Scanner-Organizer.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Receipt-Scanner-Organizer.exe)** - version 1.101, 294 KB
+
+### Receivables Aging Tracker
+
+Receivables Aging Tracker tracks unpaid invoices by how old they are, with part payments, a chart and reminder letters you can reword. It sends nothing itself, and you should check your local rules before a final notice.
+
+**What's new in 1.101:** First public release.
+
+**[Download Receivables-Aging-Tracker.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Receivables-Aging-Tracker.exe)** - version 1.101, 296 KB
+
+### Stock & Inventory Manager
+
+Stock & Inventory Manager keeps stock across several places with suppliers and purchase orders, receives deliveries, records every movement and reports value at cost and selling price. Orders are saved as PDF but not sent for you.
+
+**What's new in 1.101:** First public release.
+
+**[Download Stock-Inventory-Manager.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Stock-Inventory-Manager.exe)** - version 1.101, 296 KB
+
+### Subscription Tracker
+
+Subscription Tracker lists everything you pay for on a schedule, shows when each one renews next, and totals the cost per month and per year by category. It only knows what you type in, asks for no account or card details, and shows no pop-up reminders.
+
+**What's new in 1.102:** First public release.
+
+**[Download Subscription-Tracker.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Subscription-Tracker.exe)** - version 1.102, 208 KB
+
 ## Calculators & Converters
+
+### Aspect Ratio Calculator
+
+Aspect Ratio Calculator reduces a width and height to a ratio, gives the matching size for a new width or height and lists common screen and social picture sizes.
+
+**What's new in 1.102:** First public release.
+
+**[Download Aspect-Ratio-Calculator.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Aspect-Ratio-Calculator.exe)** - version 1.102, 201 KB
+
+### Compound Interest Calculator
+
+Compound Interest Calculator shows how savings grow from a starting amount and monthly additions, with a year-by-year table, a chart, inflation and the time to reach a goal. It is an estimate for planning, not financial advice.
+
+**What's new in 1.102:** First public release.
+
+**[Download Compound-Interest-Calculator.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Compound-Interest-Calculator.exe)** - version 1.102, 198 KB
+
+### Cooking Measure Converter
+
+Cooking Measure Converter converts cups, spoons, grams and ounces, including volume to weight for common ingredients, scales recipes and converts oven temperatures. Weigh when it must be exact.
+
+**What's new in 1.102:** First public release.
+
+**[Download Cooking-Measure-Converter.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Cooking-Measure-Converter.exe)** - version 1.102, 204 KB
+
+### Currency Converter
+
+Currency Converter converts between currencies using the European Central Bank's daily reference rates, with favorites, a 90-day chart and the last rates kept for offline use. Your bank's rates will differ.
+
+**What's new in 1.101:** First public release.
+
+**[Download Currency-Converter.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Currency-Converter.exe)** - version 1.101, 208 KB
 
 ### Date & Age Calculator
 
@@ -173,6 +853,118 @@ Date & Age Calculator works out an exact age in years, months and days, with tot
 
 **[Download Date-Age-Calculator.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Date-Age-Calculator.exe)** - version 1.102, 154 KB
 
+### Electrical Calculator
+
+Electrical Calculator covers Ohm's law, resistor color codes, wire sizes with voltage drop, and the running cost of an appliance. It is a planning aid, not a code book, so ask an electrician for anything that matters.
+
+**What's new in 1.102:** First public release.
+
+**[Download Electrical-Calculator.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Electrical-Calculator.exe)** - version 1.102, 230 KB
+
+### Fraction & Ruler Calculator
+
+Fraction & Ruler Calculator adds, subtracts, multiplies and divides inch fractions and feet and inches, rounds to the fraction you choose with millimetres, and reads a drawn tape measure.
+
+**What's new in 1.102:** First public release.
+
+**[Download Fraction-Ruler-Calculator.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Fraction-Ruler-Calculator.exe)** - version 1.102, 205 KB
+
+### Graphing Calculator
+
+Graphing Calculator plots functions, parametric curves and inequalities, up to twelve at once, with zoom, trace, tables and saving the graph as a picture. It does not solve equations.
+
+**What's new in 1.101:** First public release.
+
+**[Download Graphing-Calculator.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Graphing-Calculator.exe)** - version 1.101, 218 KB
+
+### Matrix & Algebra Calculator
+
+Matrix & Algebra Calculator does matrix arithmetic, determinants, inverses, equation solving and polynomial roots, showing the steps. It does not do symbolic algebra.
+
+**What's new in 1.101:** First public release.
+
+**[Download Matrix-Algebra-Calculator.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Matrix-Algebra-Calculator.exe)** - version 1.101, 218 KB
+
+### Number Base Converter
+
+Number Base Converter converts whole numbers of any size between decimal, hexadecimal, binary, octal and other bases, with signed values and a view of the bits.
+
+**What's new in 1.102:** First public release.
+
+**[Download Number-Base-Converter.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Number-Base-Converter.exe)** - version 1.102, 199 KB
+
+### Percentage & Discount Calculator
+
+Percentage & Discount Calculator does percent of, percent change, sale prices with two discounts and tax, and works back to the price before tax or a discount.
+
+**What's new in 1.102:** First public release.
+
+**[Download Percentage-Discount-Calculator.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Percentage-Discount-Calculator.exe)** - version 1.102, 198 KB
+
+### Print Size & DPI Calculator
+
+Print Size & DPI Calculator works out print sizes, the pixels needed for a paper size and whether a picture is big enough, from the sizes you type.
+
+**What's new in 1.102:** First public release.
+
+**[Download Print-Size-DPI-Calculator.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Print-Size-DPI-Calculator.exe)** - version 1.102, 200 KB
+
+### Probability Calculator
+
+Probability Calculator works out combinations, permutations, dice totals, card draws and binomial, normal and Poisson distributions, showing the formula and the chance.
+
+**What's new in 1.101:** First public release.
+
+**[Download Probability-Calculator.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Probability-Calculator.exe)** - version 1.101, 221 KB
+
+### Programmer Calculator
+
+Programmer Calculator does sums mixing hex, binary, octal and decimal with bitwise operations, shifts and rotates in 8 to 64 bits, and lets you flip any bit. Whole numbers only.
+
+**What's new in 1.101:** First public release.
+
+**[Download Programmer-Calculator.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Programmer-Calculator.exe)** - version 1.101, 192 KB
+
+### Roman Numeral & Words Converter
+
+Roman Numeral & Words Converter converts numbers to Roman numerals and back, and writes numbers in English words, as money, for a check, in order or as a year.
+
+**What's new in 1.102:** First public release.
+
+**[Download Roman-Numeral-Words-Converter.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Roman-Numeral-Words-Converter.exe)** - version 1.102, 206 KB
+
+### Scientific Calculator
+
+Scientific Calculator works out sums typed the way you write them, shows the answer as you type, keeps a tape of past sums and has five memory slots, with degrees, radians or grads.
+
+**What's new in 1.102:** First public release.
+
+**[Download Scientific-Calculator.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Scientific-Calculator.exe)** - version 1.102, 205 KB
+
+### Time Duration Calculator
+
+Time Duration Calculator adds, subtracts, multiplies and divides lengths of time on a paper-style tape, handles video timecodes, and totals a weekly timesheet with optional rounding and pay.
+
+**What's new in 1.102:** First public release.
+
+**[Download Time-Duration-Calculator.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Time-Duration-Calculator.exe)** - version 1.102, 216 KB
+
+### Tip & Bill Splitter
+
+Tip & Bill Splitter splits a bill evenly to the cent, or by who had what, with tax and tip included.
+
+**What's new in 1.102:** First public release.
+
+**[Download Tip-Bill-Splitter.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Tip-Bill-Splitter.exe)** - version 1.102, 202 KB
+
+### Trip Cost Calculator
+
+Trip Cost Calculator estimates fuel, tolls and parking for a drive from the distance you type and splits it between people. It does not look up routes or prices.
+
+**What's new in 1.102:** First public release.
+
+**[Download Trip-Cost-Calculator.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Trip-Cost-Calculator.exe)** - version 1.102, 198 KB
+
 ### Unit Converter
 
 Unit Converter converts between units of length, weight, volume, temperature, area, speed, time, digital storage, energy, power, pressure, angle and fuel economy. Type a number to see the result, plus the same value in every other unit of that kind. Swap the two units with one click and copy any answer.
@@ -180,6 +972,492 @@ Unit Converter converts between units of length, weight, volume, temperature, ar
 **What's new in 1.102:** New program icon, and a Donate $1 button in the About box and along the bottom of the window.
 
 **[Download Unit-Converter.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Unit-Converter.exe)** - version 1.102, 158 KB
+
+## Content Creator & Media Business
+
+### Analytics Importer
+
+Analytics Importer opens exported platform files and charts growth by day, week or month against the period before. It does not sign in to any platform.
+
+**What's new in 1.101:** First public release.
+
+**[Download Analytics-Importer.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Analytics-Importer.exe)** - version 1.101, 274 KB
+
+### Brand Kit Manager
+
+Brand Kit Manager keeps logos, colors, fonts and rules for your brands, shows which colors read well together and exports a style guide or brand kit folder.
+
+**What's new in 1.101:** First public release.
+
+**[Download Brand-Kit-Manager.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Brand-Kit-Manager.exe)** - version 1.101, 289 KB
+
+### Caption Burner
+
+Caption Burner lets you type or open subtitles, style and place them, and save a new video with the words in the picture. The original is never changed.
+
+**What's new in 1.101:** First public release.
+
+**[Download Caption-Burner.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Caption-Burner.exe)** - version 1.101, 233 KB
+
+### Clip Marker and Batch Exporter
+
+Clip Marker and Batch Exporter lets you mark moments while playing footage and export all the clips at once, quickly or exactly. The original videos are never changed.
+
+**What's new in 1.101:** First public release.
+
+**[Download Clip-Marker-and-Batch-Exporter.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Clip-Marker-and-Batch-Exporter.exe)** - version 1.101, 235 KB
+
+### Content Calendar
+
+Content Calendar plans content on a drag-and-drop month calendar colored by status, with an idea list, search and CSV or picture export. It plans only and publishes nothing.
+
+**What's new in 1.101:** First public release.
+
+**[Download Content-Calendar.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Content-Calendar.exe)** - version 1.101, 239 KB
+
+### Hashtag Manager
+
+Hashtag Manager keeps hashtags in named sets for each platform and topic, searches them and copies one or several sets ready to paste. It works offline.
+
+**What's new in 1.102:** First public release.
+
+**[Download Hashtag-Manager.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Hashtag-Manager.exe)** - version 1.102, 206 KB
+
+### Link-in-Bio Page Builder
+
+Link-in-Bio Page Builder designs a simple page of link buttons and exports it as one web page file. You host it yourself; it does not count clicks.
+
+**What's new in 1.101:** First public release.
+
+**[Download Link-in-Bio-Page-Builder.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Link-in-Bio-Page-Builder.exe)** - version 1.101, 243 KB
+
+### Media Kit Builder
+
+Media Kit Builder turns your photo, figures, rates and past work into a media kit PDF. The figures are the ones you type in.
+
+**What's new in 1.101:** First public release.
+
+**[Download Media-Kit-Builder.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Media-Kit-Builder.exe)** - version 1.101, 274 KB
+
+### Reply Template Manager
+
+Reply Template Manager keeps your saved replies in categories and copies one with a click, filling in blanks such as a name. Do not save passwords or card numbers in it.
+
+**What's new in 1.102:** First public release.
+
+**[Download Reply-Template-Manager.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Reply-Template-Manager.exe)** - version 1.102, 240 KB
+
+### Screenplay Writer
+
+Screenplay Writer writes scripts in plain Fountain text with industry page layout, scene navigation and PDF export. Side-by-side dialogue and scene numbers on pages are not supported.
+
+**What's new in 1.101:** First public release.
+
+**[Download Screenplay-Writer.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Screenplay-Writer.exe)** - version 1.101, 244 KB
+
+### Shot List and Storyboard Planner
+
+Shot List and Storyboard Planner plans shots with sketches or photos, locations and an equipment checklist, and saves the project as a PDF or prints it.
+
+**What's new in 1.101:** First public release.
+
+**[Download Shot-List-and-Storyboard-Planner.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Shot-List-and-Storyboard-Planner.exe)** - version 1.101, 281 KB
+
+### Show Notes and Chapter Tool
+
+Show Notes and Chapter Tool keeps episode details, marks chapters while a recording plays and saves video descriptions and show notes. It does not record, transcribe or upload.
+
+**What's new in 1.101:** First public release.
+
+**[Download Show-Notes-and-Chapter-Tool.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Show-Notes-and-Chapter-Tool.exe)** - version 1.101, 251 KB
+
+### Social Media Image Resizer
+
+Social Media Image Resizer makes all the picture sizes you tick from one image, cropping where the detail is or where you click, or fitting with a border. The original is only read; check the crop.
+
+**What's new in 1.102:** First public release.
+
+**[Download Social-Media-Image-Resizer.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Social-Media-Image-Resizer.exe)** - version 1.102, 268 KB
+
+### Social Post Scheduler
+
+Social Post Scheduler plans posts on a calendar and reminds you when one is due while it is running. It copies the text and opens the site for you to paste; it does not publish or keep passwords.
+
+**What's new in 1.101:** First public release.
+
+**[Download Social-Post-Scheduler.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Social-Post-Scheduler.exe)** - version 1.101, 242 KB
+
+### Stock Asset Browser
+
+Stock Asset Browser keeps licence, source, end date and credit notes for stock music, footage and images, with search, filters and a licence report. It does not check licences for you.
+
+**What's new in 1.101:** First public release.
+
+**[Download Stock-Asset-Browser.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Stock-Asset-Browser.exe)** - version 1.101, 236 KB
+
+### Stream Overlay Builder
+
+Stream Overlay Builder builds scenes with text, clocks, goal bars and alerts that you add to your streaming software as a browser source. Alerts are fired by hand; it is not connected to any account.
+
+**What's new in 1.101:** First public release.
+
+**[Download Stream-Overlay-Builder.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Stream-Overlay-Builder.exe)** - version 1.101, 256 KB
+
+### Teleprompter
+
+Teleprompter scrolls a script at the speed you choose, in a window or full screen, with mirroring, countdown and hotkeys for presentation remotes.
+
+**What's new in 1.102:** First public release.
+
+**[Download Teleprompter.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Teleprompter.exe)** - version 1.102, 244 KB
+
+### Thumbnail Designer
+
+Thumbnail Designer makes video thumbnails from templates with outlined text, pictures and face cutouts you trace yourself, and exports JPEG or PNG.
+
+**What's new in 1.101:** First public release.
+
+**[Download Thumbnail-Designer.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Thumbnail-Designer.exe)** - version 1.101, 213 KB
+
+### Title Card and Lower-Third Maker
+
+Title Card and Lower-Third Maker makes titles and lower thirds as MP4 video, see-through PNG frames or one picture. The MP4 itself is not transparent and has no sound.
+
+**What's new in 1.101:** First public release.
+
+**[Download Title-Card-and-Lower-Third-Maker.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Title-Card-and-Lower-Third-Maker.exe)** - version 1.101, 235 KB
+
+### Video Chapter Generator
+
+Video Chapter Generator turns a pasted list of timestamps or lengths into tidy chapter text for a video description, with warnings for common chapter rules.
+
+**What's new in 1.102:** First public release.
+
+**[Download Video-Chapter-Generator.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Video-Chapter-Generator.exe)** - version 1.102, 193 KB
+
+## Data, Spreadsheets & Databases
+
+### Chart Maker
+
+Chart Maker turns a CSV or Excel file, or data you type or paste, into column, bar, line, area, pie, donut and scatter charts. Group and order the values, add titles and a key, then save the chart as a picture or copy it.
+
+**What's new in 1.102:** First public release.
+
+**[Download Chart-Maker.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Chart-Maker.exe)** - version 1.102, 229 KB
+
+### Contact Manager
+
+Contact Manager is an address book with groups, notes and birthdays. It imports and exports vCard, CSV and Excel, shows upcoming birthdays, and finds and merges duplicates after asking. Your contacts stay on this computer.
+
+**What's new in 1.101:** First public release.
+
+**[Download Contact-Manager.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Contact-Manager.exe)** - version 1.101, 278 KB
+
+### CSV Merge and Split
+
+CSV Merge and Split joins many CSV files into one, matching columns by name or position, or cuts one big file into smaller ones by row count, number of pieces or the values in a column. It reads common separators and encodings, previews the result, and never changes your original files.
+
+**What's new in 1.102:** First public release.
+
+**[Download CSV-Merge-and-Split.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/CSV-Merge-and-Split.exe)** - version 1.102, 256 KB
+
+### CSV Viewer & Editor
+
+CSV Viewer & Editor opens large CSV, TSV and Excel XLSX files without Excel. Sort, filter, find and replace, edit cells and columns with undo, see a summary of a column, and save as CSV, TSV or XLSX, keeping the file's separator and encoding.
+
+**What's new in 1.101:** First public release.
+
+**[Download CSV-Viewer-Editor.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/CSV-Viewer-Editor.exe)** - version 1.101, 228 KB
+
+### Data Anonymizer
+
+Data Anonymizer replaces names, emails, phone numbers, IDs and more in CSV or Excel files with realistic fake values and saves a copy, keeping the same person consistent. Check the result before sharing it: unusual data and details inside notes can slip through.
+
+**What's new in 1.101:** First public release.
+
+**[Download Data-Anonymizer.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Data-Anonymizer.exe)** - version 1.101, 228 KB
+
+### Data Cleaner
+
+Data Cleaner tidies a CSV or Excel list: trims spaces, fixes letter case, formats phone numbers and dates, tidies email addresses and removes duplicates and empty rows. Changed cells are highlighted and can be undone, the steps can be saved and run again, and values it does not understand are left as they are.
+
+**What's new in 1.101:** First public release.
+
+**[Download Data-Cleaner.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Data-Cleaner.exe)** - version 1.101, 228 KB
+
+### Database Backup Scheduler
+
+Database Backup Scheduler backs up SQLite, SQL Server, MySQL and PostgreSQL databases on demand or on a schedule, with optional zip compression, history and failure alerts. No passwords are stored. Scheduled jobs run while the program is open, and MySQL and PostgreSQL need their own dump tools. Test your restores.
+
+**What's new in 1.101:** First public release.
+
+**[Download Database-Backup-Scheduler.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Database-Backup-Scheduler.exe)** - version 1.101, 264 KB
+
+### Excel to CSV Batch Converter
+
+Excel to CSV Batch Converter converts XLSX, XLSM and old XLS files to CSV, one file per sheet, for single files or whole folders, with a choice of separator and encoding. Excel is not needed. Existing CSV files are not replaced unless you allow it.
+
+**What's new in 1.101:** First public release.
+
+**[Download Excel-to-CSV-Batch-Converter.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Excel-to-CSV-Batch-Converter.exe)** - version 1.101, 225 KB
+
+### Inventory Tracker
+
+Inventory Tracker tracks items, quantities, locations and reorder levels, with low stock shown in red. Scan or type a barcode to add or take stock, see every movement and the stock value, and import or export CSV and Excel files.
+
+**What's new in 1.101:** First public release.
+
+**[Download Inventory-Tracker.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Inventory-Tracker.exe)** - version 1.101, 258 KB
+
+### JSON & CSV Converter
+
+JSON & CSV Converter turns a JSON list into a CSV table, giving nested values their own columns, and turns a table back into nested JSON. It can stop spreadsheet formulas running. Files up to 4 MB; converting both ways can drop empty values.
+
+**What's new in 1.102:** First public release.
+
+**[Download JSON-CSV-Converter.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/JSON-CSV-Converter.exe)** - version 1.102, 212 KB
+
+### Log-to-Dashboard
+
+Log-to-Dashboard reads web server, IIS, JSON, syslog and ordinary log files and shows entries over time, levels, top sources and frequent messages. Search and filter, export what you see, and set alerts while following a file. Logs are only read.
+
+**What's new in 1.101:** First public release.
+
+**[Download Log-to-Dashboard.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Log-to-Dashboard.exe)** - version 1.101, 258 KB
+
+### Mail Merge Tool
+
+Mail Merge Tool merges a CSV or Excel list into letters, address labels or certificates with a page preview, printing and PDF. It also fills your own Word templates, one document per row or one combined, without changing the template.
+
+**What's new in 1.101:** First public release.
+
+**[Download Mail-Merge-Tool.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Mail-Merge-Tool.exe)** - version 1.101, 242 KB
+
+### Personal Database Builder
+
+Personal Database Builder lets you design your own tables and forms for tracking anything, with no coding. Search, sort and total your records, change fields later, and import or export CSV and Excel files. Your data stays on this computer.
+
+**What's new in 1.101:** First public release.
+
+**[Download Personal-Database-Builder.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Personal-Database-Builder.exe)** - version 1.101, 268 KB
+
+### Pivot Table Tool
+
+Pivot Table Tool summarizes CSV and Excel data: drag fields into rows, columns, values and filters, choose sum, count, average and more, group dates by year, quarter or month, and export the table to XLSX or CSV.
+
+**What's new in 1.101:** First public release.
+
+**[Download Pivot-Table-Tool.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Pivot-Table-Tool.exe)** - version 1.101, 232 KB
+
+### Report Designer
+
+Report Designer makes printable reports from a CSV or Excel file. Drag fields onto the page, group with subtotals, sort and total, then preview, print or save as PDF. Layouts can be saved. Printing takes up to 20,000 rows.
+
+**What's new in 1.101:** First public release.
+
+**[Download Report-Designer.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Report-Designer.exe)** - version 1.101, 248 KB
+
+### Spreadsheet Compare
+
+Spreadsheet Compare compares two Excel or CSV files cell by cell, or row by row using a key column, lists every difference and highlights changed cells and new rows. It can save an XLSX report. It compares values, not formatting or formulas, and changes neither file.
+
+**What's new in 1.101:** First public release.
+
+**[Download Spreadsheet-Compare.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Spreadsheet-Compare.exe)** - version 1.101, 236 KB
+
+### SQLite Browser
+
+SQLite Browser opens or creates SQLite databases. Browse and edit rows, design tables and indexes, run SQL and export the results, and import CSV or Excel files as new tables. A backup copy of the file is made before the first change in a session.
+
+**What's new in 1.101:** First public release.
+
+**[Download SQLite-Browser.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/SQLite-Browser.exe)** - version 1.101, 242 KB
+
+### Statistics Calculator
+
+Statistics Calculator works out count, mean, median, mode, quartiles, standard deviation and more from pasted numbers, shows a simple histogram, and fits a straight line with correlation to pairs of numbers. Nothing is sent anywhere.
+
+**What's new in 1.102:** First public release.
+
+**[Download Statistics-Calculator.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Statistics-Calculator.exe)** - version 1.102, 202 KB
+
+### Survey & Form Builder
+
+Survey & Form Builder builds forms with text, choice, rating, number and date questions. Fill them in on your PC or let people on your network answer through a web page while the program is open, then see results as charts and export them. The link is not encrypted, so do not ask for secrets.
+
+**What's new in 1.101:** First public release.
+
+**[Download Survey-Form-Builder.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Survey-Form-Builder.exe)** - version 1.101, 300 KB
+
+### vCard and CSV Contact Converter
+
+vCard and CSV Contact Converter converts contact lists between vCard and CSV, combines several files into one list and merges duplicates after asking. It never changes your files. Photos are ignored, and each contact keeps at most three emails, three phone numbers and one address.
+
+**What's new in 1.102:** First public release.
+
+**[Download vCard-and-CSV-Contact-Converter.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/vCard-and-CSV-Contact-Converter.exe)** - version 1.102, 210 KB
+
+## Desktop Customization
+
+### Always-on-Top Pinner
+
+Always-on-Top Pinner keeps any window above the others from a list or a hotkey. Administrator programs cannot be pinned unless it runs that way too.
+
+**What's new in 1.102:** First public release.
+
+**[Download Always-on-Top-Pinner.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Always-on-Top-Pinner.exe)** - version 1.102, 212 KB
+
+### Cursor Highlighter
+
+Cursor Highlighter circles the pointer, marks clicks and can show keys for demonstrations, by default only shortcuts and special keys. Keys are never saved.
+
+**What's new in 1.102:** First public release.
+
+**[Download Cursor-Highlighter.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Cursor-Highlighter.exe)** - version 1.102, 217 KB
+
+### Dark Mode Scheduler
+
+Dark Mode Scheduler switches Windows between light and dark at set times or at sunrise and sunset from your location figures. It must be running.
+
+**What's new in 1.102:** First public release.
+
+**[Download Dark-Mode-Scheduler.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Dark-Mode-Scheduler.exe)** - version 1.102, 212 KB
+
+### Desktop Fences
+
+Desktop Fences draws labelled, collapsible boxes on the desktop that hold shortcuts to your files and programs without moving or deleting anything.
+
+**What's new in 1.101:** First public release.
+
+**[Download Desktop-Fences.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Desktop-Fences.exe)** - version 1.101, 208 KB
+
+### Desktop Icon Saver
+
+Desktop Icon Saver saves where your desktop icons are and puts them back after a screen change. Only positions change, and auto arrange must be off.
+
+**What's new in 1.102:** First public release.
+
+**[Download Desktop-Icon-Saver.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Desktop-Icon-Saver.exe)** - version 1.102, 216 KB
+
+### Desktop Sticky Widgets Pack
+
+Desktop Sticky Widgets Pack has five small desktop gadgets: a to-do list, countdown, calculator, stopwatch and timer.
+
+**What's new in 1.101:** First public release.
+
+**[Download Desktop-Sticky-Widgets-Pack.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Desktop-Sticky-Widgets-Pack.exe)** - version 1.101, 208 KB
+
+### Desktop Widgets
+
+Desktop Widgets puts a clock, calendar, notes pad and weather on your desktop. Weather comes from the US National Weather Service, so it covers the United States only.
+
+**What's new in 1.101:** First public release.
+
+**[Download Desktop-Widgets.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Desktop-Widgets.exe)** - version 1.101, 230 KB
+
+### Icon Pack Applier
+
+Icon Pack Applier changes the icons of folders and drives in bulk, with built-in colored folders or your own icon files, and can undo. System folders are refused.
+
+**What's new in 1.101:** First public release.
+
+**[Download Icon-Pack-Applier.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Icon-Pack-Applier.exe)** - version 1.101, 222 KB
+
+### Keep-Awake Tool
+
+Keep-Awake Tool stops the PC sleeping for a set time, until a clock time or while chosen programs run. A laptop kept awake in a bag can get hot.
+
+**What's new in 1.102:** First public release.
+
+**[Download Keep-Awake-Tool.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Keep-Awake-Tool.exe)** - version 1.102, 213 KB
+
+### Multi-Monitor Wallpaper Spanner
+
+Multi-Monitor Wallpaper Spanner spreads one picture across all your screens with fill, fit, stretch or repeat and an allowance for screen frames, and can put back what you had.
+
+**What's new in 1.102:** First public release.
+
+**[Download Multi-Monitor-Wallpaper-Spanner.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Multi-Monitor-Wallpaper-Spanner.exe)** - version 1.102, 214 KB
+
+### Program Dock
+
+Program Dock is a bar on any edge of the screen for your programs, files, folders and web pages, which can hide until you need it.
+
+**What's new in 1.101:** First public release.
+
+**[Download Program-Dock.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Program-Dock.exe)** - version 1.101, 204 KB
+
+### Quick Folder Bar
+
+Quick Folder Bar pins favorite folders to a small floating bar and jumps File Explorer or an Open or Save window straight to one.
+
+**What's new in 1.101:** First public release.
+
+**[Download Quick-Folder-Bar.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Quick-Folder-Bar.exe)** - version 1.101, 210 KB
+
+### Screen Color Temperature Controller
+
+Screen Color Temperature Controller warms and dims the screen along a curve you draw across the day, and returns it to normal when closed. It is off until you tick the box.
+
+**What's new in 1.101:** First public release.
+
+**[Download Screen-Color-Temperature-Controller.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Screen-Color-Temperature-Controller.exe)** - version 1.101, 204 KB
+
+### Screen Magnifier & Ruler
+
+Screen Magnifier & Ruler shows a live enlarged view around the pointer with color and distance readouts, plus an on-screen ruler. Nothing on screen is saved.
+
+**What's new in 1.102:** First public release.
+
+**[Download Screen-Magnifier-Ruler.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Screen-Magnifier-Ruler.exe)** - version 1.102, 210 KB
+
+### Screensaver Maker
+
+Screensaver Maker makes a Windows screen saver from your photos, a clock, stars or other animations, saved as a .scr file or set as yours. A photo slideshow needs its folder kept in place.
+
+**What's new in 1.101:** First public release.
+
+**[Download Screensaver-Maker.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Screensaver-Maker.exe)** - version 1.101, 202 KB
+
+### Theme Manager
+
+Theme Manager saves your wallpaper, colors, sounds, pointers and desktop icons as named themes you can switch between and share as a file, keeping the previous look.
+
+**What's new in 1.101:** First public release.
+
+**[Download Theme-Manager.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Theme-Manager.exe)** - version 1.101, 208 KB
+
+### Virtual Desktop Switcher
+
+Virtual Desktop Switcher names your Windows virtual desktops, jumps to them with hotkeys and gives each its own wallpaper.
+
+**What's new in 1.101:** First public release.
+
+**[Download Virtual-Desktop-Switcher.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Virtual-Desktop-Switcher.exe)** - version 1.101, 206 KB
+
+### Wallpaper Changer
+
+Wallpaper Changer rotates pictures from your folders, per monitor if you like, and can put back what you had before. It must be running to change pictures.
+
+**What's new in 1.102:** First public release.
+
+**[Download Wallpaper-Changer.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Wallpaper-Changer.exe)** - version 1.102, 217 KB
+
+### Window Snapper
+
+Window Snapper puts windows into zones with hotkeys or by holding Shift while dragging, with built-in and custom layouts, tiling and undo. Administrator programs cannot be moved.
+
+**What's new in 1.101:** First public release.
+
+**[Download Window-Snapper.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Window-Snapper.exe)** - version 1.101, 212 KB
+
+### Window Transparency Tool
+
+Window Transparency Tool makes windows see-through with a slider or hotkeys and rules per program, never fainter than 20 percent. Some windows do not allow it.
+
+**What's new in 1.102:** First public release.
+
+**[Download Window-Transparency-Tool.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Window-Transparency-Tool.exe)** - version 1.102, 216 KB
 
 ## Developer Tools
 
@@ -343,6 +1621,168 @@ Version & Build Manager keeps each program's version number, adds 0.001 when you
 
 **[Download Version-Build-Manager.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Version-Build-Manager.exe)** - version 1.102, 214 KB
 
+## Education & Learning
+
+### Chemical Equation Balancer
+
+Chemical Equation Balancer balances equations including brackets, hydrates and charges, shows the working and works out molar masses and amounts.
+
+**What's new in 1.101:** First public release.
+
+**[Download Chemical-Equation-Balancer.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Chemical-Equation-Balancer.exe)** - version 1.101, 216 KB
+
+### Coding Practice Playground
+
+Coding Practice Playground gives short C# exercises that are checked when you run them, with hints and solutions. Your code runs on your own PC, so do not paste in code you do not trust.
+
+**What's new in 1.101:** First public release.
+
+**[Download Coding-Practice-Playground.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Coding-Practice-Playground.exe)** - version 1.101, 243 KB
+
+### Course Authoring Tool
+
+Course Authoring Tool builds lessons with slides and quizzes and exports them as a package that opens in a browser, with a SCORM 1.2 file for learning systems.
+
+**What's new in 1.101:** First public release.
+
+**[Download Course-Authoring-Tool.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Course-Authoring-Tool.exe)** - version 1.101, 252 KB
+
+### Digital Whiteboard
+
+Digital Whiteboard is an endless board for drawing, shapes, text, sticky notes and pictures, with undo, zoom, saved boards and PNG export.
+
+**What's new in 1.101:** First public release.
+
+**[Download Digital-Whiteboard.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Digital-Whiteboard.exe)** - version 1.101, 199 KB
+
+### Flashcard Trainer
+
+Flashcard Trainer makes decks with words and pictures and schedules reviews by how well you remember each card, with import and progress charts.
+
+**What's new in 1.101:** First public release.
+
+**[Download Flashcard-Trainer.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Flashcard-Trainer.exe)** - version 1.101, 277 KB
+
+### Geography Quiz
+
+Geography Quiz tests capitals, countries, map locations and some flags, with three levels, a region filter and best scores. The map is rough.
+
+**What's new in 1.101:** First public release.
+
+**[Download Geography-Quiz.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Geography-Quiz.exe)** - version 1.101, 262 KB
+
+### Lesson Plan Builder
+
+Lesson Plan Builder writes lesson plans with objectives, standards, timed activities and homework, warns when they run too long, and prints or saves them.
+
+**What's new in 1.101:** First public release.
+
+**[Download Lesson-Plan-Builder.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Lesson-Plan-Builder.exe)** - version 1.101, 268 KB
+
+### Math Practice Generator
+
+Math Practice Generator gives endless problems in nine topics from addition to quadratic equations, keeps score and makes worksheets with answer keys to print or save.
+
+**What's new in 1.102:** First public release.
+
+**[Download Math-Practice-Generator.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Math-Practice-Generator.exe)** - version 1.102, 240 KB
+
+### Morse Code Trainer
+
+Morse Code Trainer translates text to and from Morse code, plays it as sound or flashing light and trains you to read it by ear. Do not use the light if flashing light affects you.
+
+**What's new in 1.102:** First public release.
+
+**[Download Morse-Code-Trainer.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Morse-Code-Trainer.exe)** - version 1.102, 240 KB
+
+### Music Theory Trainer
+
+Music Theory Trainer practices notes on the staff, intervals and chords by ear and notes on a virtual keyboard, with a page of scales and chords.
+
+**What's new in 1.101:** First public release.
+
+**[Download Music-Theory-Trainer.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Music-Theory-Trainer.exe)** - version 1.101, 236 KB
+
+### Periodic Table Explorer
+
+Periodic Table Explorer shows all 118 elements with their figures, electron arrangement and isotopes, color coding by category or property, and a quiz. Check any value you will rely on against an official source.
+
+**What's new in 1.102:** First public release.
+
+**[Download Periodic-Table-Explorer.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Periodic-Table-Explorer.exe)** - version 1.102, 270 KB
+
+### Quiz Maker
+
+Quiz Maker builds multiple-choice, true or false and fill-in quizzes to take on screen with scoring, or to print with an answer key.
+
+**What's new in 1.101:** First public release.
+
+**[Download Quiz-Maker.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Quiz-Maker.exe)** - version 1.101, 280 KB
+
+### Reading Speed Trainer
+
+Reading Speed Trainer times your reading, paces text for you and asks questions on its stories, keeping a chart of your speed.
+
+**What's new in 1.102:** First public release.
+
+**[Download Reading-Speed-Trainer.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Reading-Speed-Trainer.exe)** - version 1.102, 256 KB
+
+### Spelling Trainer
+
+Spelling Trainer says a word with the voice built into Windows and you type it, repeating missed words, with starter lists and your own.
+
+**What's new in 1.102:** First public release.
+
+**[Download Spelling-Trainer.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Spelling-Trainer.exe)** - version 1.102, 238 KB
+
+### Study Planner
+
+Study Planner spreads the study time for your exams and assignments over the days left, shows what to study today and warns when there is not enough time. The plan is a suggestion and it shows no pop-up reminders.
+
+**What's new in 1.102:** First public release.
+
+**[Download Study-Planner.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Study-Planner.exe)** - version 1.102, 219 KB
+
+### Teacher Gradebook
+
+Teacher Gradebook records scores for classes, students and assignments, works out weighted or points grades and prints reports. Student data stays on the PC unencrypted, so follow your school's rules.
+
+**What's new in 1.101:** First public release.
+
+**[Download Teacher-Gradebook.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Teacher-Gradebook.exe)** - version 1.101, 274 KB
+
+### Times Tables Trainer
+
+Times Tables Trainer lets children practice chosen multiplication tables, do a round of twenty or beat the clock, bringing back missed facts and awarding stars.
+
+**What's new in 1.102:** First public release.
+
+**[Download Times-Tables-Trainer.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Times-Tables-Trainer.exe)** - version 1.102, 234 KB
+
+### Typing Speed Test
+
+Typing Speed Test times your typing on words, sentences or symbols and shows words a minute, accuracy, personal bests and a chart.
+
+**What's new in 1.102:** First public release.
+
+**[Download Typing-Speed-Test.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Typing-Speed-Test.exe)** - version 1.102, 238 KB
+
+### Typing Tutor
+
+Typing Tutor gives lessons and drills that show speed and accuracy and builds practice from the keys you miss most.
+
+**What's new in 1.101:** First public release.
+
+**[Download Typing-Tutor.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Typing-Tutor.exe)** - version 1.101, 250 KB
+
+### Vocabulary Builder
+
+Vocabulary Builder keeps words with meanings and examples in any language and brings them back for typed review at longer gaps as you learn them.
+
+**What's new in 1.101:** First public release.
+
+**[Download Vocabulary-Builder.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Vocabulary-Builder.exe)** - version 1.101, 258 KB
+
 ## File & Folder Management
 
 ### Bulk Renamer Pro
@@ -504,6 +1944,460 @@ Similar Photo Finder finds pictures that look alike, not just exact copies: the 
 **What's new in 1.102:** New program icon, and a Donate $1 button in the About box and along the bottom of the window.
 
 **[Download Similar-Photo-Finder.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Similar-Photo-Finder.exe)** - version 1.102, 228 KB
+
+## Games & Fun
+
+### 2D Game Maker
+
+2D Game Maker builds simple tile games with painted levels and one-line rules, and can make your game into its own program. Graphics are simple shapes and there is no sound.
+
+**What's new in 1.101:** First public release.
+
+**[Download 2D-Game-Maker.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/2D-Game-Maker.exe)** - version 1.101, 225 KB
+
+### Arcade Snake Pack
+
+Arcade Snake Pack holds Snake and two more small arcade games with high scores. There is no sound.
+
+**What's new in 1.102:** First public release.
+
+**[Download Arcade-Snake-Pack.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Arcade-Snake-Pack.exe)** - version 1.102, 233 KB
+
+### Bingo Caller & Card Maker
+
+Bingo Caller & Card Maker calls numbers with a big-screen window, prints up to 500 cards and checks a winner by card number. Keep the set number the same between printing and checking.
+
+**What's new in 1.102:** First public release.
+
+**[Download Bingo-Caller-Card-Maker.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Bingo-Caller-Card-Maker.exe)** - version 1.102, 244 KB
+
+### Chess Board
+
+Chess Board plays chess against a built-in engine at five levels, or two people, with full rules, hints, take back and PGN files. The engine is modest.
+
+**What's new in 1.101:** First public release.
+
+**[Download Chess-Board.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Chess-Board.exe)** - version 1.101, 222 KB
+
+### Code Breaker
+
+Code Breaker is a game of working out a hidden code of colors or digits in as few guesses as you can.
+
+**What's new in 1.102:** First public release.
+
+**[Download Code-Breaker.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Code-Breaker.exe)** - version 1.102, 234 KB
+
+### Crossword Maker
+
+Crossword Maker builds a crossword from your words and clues, lets you solve it on screen or print it with an answer key, and saves it to a file. Its grids do not follow newspaper symmetry rules.
+
+**What's new in 1.102:** First public release.
+
+**[Download Crossword-Maker.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Crossword-Maker.exe)** - version 1.102, 232 KB
+
+### Dice Roller & Tabletop Toolkit
+
+Dice Roller & Tabletop Toolkit rolls dice written the tabletop way and keeps initiative order, simple character sheets and name generators.
+
+**What's new in 1.101:** First public release.
+
+**[Download Dice-Roller-Tabletop-Toolkit.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Dice-Roller-Tabletop-Toolkit.exe)** - version 1.101, 237 KB
+
+### Hangman
+
+Hangman is the word guessing game with built-in categories, your own word lists, hints and a record of wins and streaks.
+
+**What's new in 1.102:** First public release.
+
+**[Download Hangman.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Hangman.exe)** - version 1.102, 208 KB
+
+### Jigsaw Puzzle Maker
+
+Jigsaw Puzzle Maker cuts any photo into interlocking pieces that you drag and snap together, and keeps your progress. Pieces are not rotated.
+
+**What's new in 1.101:** First public release.
+
+**[Download Jigsaw-Puzzle-Maker.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Jigsaw-Puzzle-Maker.exe)** - version 1.101, 236 KB
+
+### Letter Compass
+
+Letter Compass is an original daily word puzzle where arrows point you through the alphabet, with practice words, your own list and statistics.
+
+**What's new in 1.101:** First public release.
+
+**[Download Letter-Compass.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Letter-Compass.exe)** - version 1.101, 261 KB
+
+### Line Duel
+
+Line Duel plays four in a row and three in a row against a computer at three levels, or against another person.
+
+**What's new in 1.101:** First public release.
+
+**[Download Line-Duel.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Line-Duel.exe)** - version 1.101, 228 KB
+
+### Memory Match
+
+Memory Match is the card pairs game with four themes and sizes, for one player or two. There is no sound.
+
+**What's new in 1.102:** First public release.
+
+**[Download Memory-Match.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Memory-Match.exe)** - version 1.102, 234 KB
+
+### Mine Grid Puzzle
+
+Mine Grid Puzzle is the classic mine-finding puzzle with three sizes or your own, a safe first click and best times. Some boards need a guess.
+
+**What's new in 1.102:** First public release.
+
+**[Download Mine-Grid-Puzzle.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Mine-Grid-Puzzle.exe)** - version 1.102, 234 KB
+
+### Ricochet Yard
+
+Ricochet Yard is an original bat-and-ball game where wind bends the ball, with power-ups, eight levels and a level editor.
+
+**What's new in 1.101:** First public release.
+
+**[Download Ricochet-Yard.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Ricochet-Yard.exe)** - version 1.101, 238 KB
+
+### Solitaire Collection
+
+Solitaire Collection has Klondike, Spider, FreeCell and Golf with drag and drop, undo, hints, statistics and four looks.
+
+**What's new in 1.101:** First public release.
+
+**[Download Solitaire-Collection.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Solitaire-Collection.exe)** - version 1.101, 238 KB
+
+### Sudoku
+
+Sudoku makes puzzles at three levels, with notes, undo, checking, hints that explain themselves and saved games, and can check or solve a puzzle you type in.
+
+**What's new in 1.102:** First public release.
+
+**[Download Sudoku.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Sudoku.exe)** - version 1.102, 210 KB
+
+### Tenfall
+
+Tenfall is an original falling-tile puzzle: make runs that add up to ten to clear them, with chains, rising speed and best scores.
+
+**What's new in 1.101:** First public release.
+
+**[Download Tenfall.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Tenfall.exe)** - version 1.101, 227 KB
+
+### Text Adventure Engine
+
+Text Adventure Engine lets you write interactive stories as plain text, lists mistakes and plays them with saved games. A short story is included.
+
+**What's new in 1.101:** First public release.
+
+**[Download Text-Adventure-Engine.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Text-Adventure-Engine.exe)** - version 1.101, 232 KB
+
+### Trivia Game Engine
+
+Trivia Game Engine hosts a quiz night with your questions, teams, a countdown, scores and a second window for the audience.
+
+**What's new in 1.101:** First public release.
+
+**[Download Trivia-Game-Engine.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Trivia-Game-Engine.exe)** - version 1.101, 256 KB
+
+### Wheel Spinner
+
+Wheel Spinner picks a random entry from your list on a spinning wheel, using the Windows secure random generator, with weighted chances and past winners.
+
+**What's new in 1.102:** First public release.
+
+**[Download Wheel-Spinner.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Wheel-Spinner.exe)** - version 1.102, 232 KB
+
+## Hardware & Monitoring
+
+### Audio Device Switcher
+
+Audio Device Switcher switches speakers or microphone from the window, tray icon or a key, and can use a chosen device while a certain program runs. It relies on an unofficial Windows method that a future update could break.
+
+**What's new in 1.102:** First public release.
+
+**[Download Audio-Device-Switcher.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Audio-Device-Switcher.exe)** - version 1.102, 217 KB
+
+### Battery Health Reporter
+
+Battery Health Reporter shows in plain words how much capacity a laptop battery still holds and how it has changed. Some batteries do not report this.
+
+**What's new in 1.102:** First public release.
+
+**[Download Battery-Health-Reporter.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Battery-Health-Reporter.exe)** - version 1.102, 201 KB
+
+### Benchmark Suite
+
+Benchmark Suite tests the processor, memory, a disk and 2D drawing and compares runs. The numbers compare runs of this program only.
+
+**What's new in 1.101:** First public release.
+
+**[Download Benchmark-Suite.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Benchmark-Suite.exe)** - version 1.101, 197 KB
+
+### Camera & Mic Tester
+
+Camera & Mic Tester checks your webcam, microphone and speakers with a picture, level meter and playback. Nothing is saved or sent.
+
+**What's new in 1.102:** First public release.
+
+**[Download Camera-Mic-Tester.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Camera-Mic-Tester.exe)** - version 1.102, 227 KB
+
+### Disk Health Viewer
+
+Disk Health Viewer reads each drive's health, temperature and wear in plain words and remembers earlier checks. It only reads, and some drives or USB enclosures give no data without administrator rights or at all.
+
+**What's new in 1.101:** First public release.
+
+**[Download Disk-Health-Viewer.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Disk-Health-Viewer.exe)** - version 1.101, 197 KB
+
+### Gamepad Tester
+
+Gamepad Tester shows every button, stick and trigger live, buzzes the motors and measures stick drift for Xbox-style controllers. Many other pads need extra software.
+
+**What's new in 1.102:** First public release.
+
+**[Download Gamepad-Tester.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Gamepad-Tester.exe)** - version 1.102, 204 KB
+
+### Hardware Inventory Report
+
+Hardware Inventory Report lists a PC's computer, processor, memory, drives, graphics, monitors and network, and compares reports from several PCs. Reports include serial numbers, so share them with care.
+
+**What's new in 1.101:** First public release.
+
+**[Download Hardware-Inventory-Report.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Hardware-Inventory-Report.exe)** - version 1.101, 206 KB
+
+### Keyboard & Mouse Tester
+
+Keyboard & Mouse Tester shows which keys work, counts mouse buttons and wheel clicks and flags a button that double-clicks by itself. Nothing you type is saved.
+
+**What's new in 1.102:** First public release.
+
+**[Download Keyboard-Mouse-Tester.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Keyboard-Mouse-Tester.exe)** - version 1.102, 202 KB
+
+### Mapped Drive Manager
+
+Mapped Drive Manager keeps your network drives in one list, connects and disconnects them and tells you when one drops. It never stores passwords; Windows asks for them.
+
+**What's new in 1.101:** First public release.
+
+**[Download Mapped-Drive-Manager.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Mapped-Drive-Manager.exe)** - version 1.101, 201 KB
+
+### Memory Usage Analyzer
+
+Memory Usage Analyzer shows which programs are using memory over time and highlights ones that keep growing. It never ends or changes another program.
+
+**What's new in 1.101:** First public release.
+
+**[Download Memory-Usage-Analyzer.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Memory-Usage-Analyzer.exe)** - version 1.101, 206 KB
+
+### Monitor Layout Manager
+
+Monitor Layout Manager saves your multi-monitor arrangements and switches between them from a list or hotkey, asking you to keep the change. All saved monitors must be connected.
+
+**What's new in 1.101:** First public release.
+
+**[Download Monitor-Layout-Manager.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Monitor-Layout-Manager.exe)** - version 1.101, 205 KB
+
+### Night Light Scheduler
+
+Night Light Scheduler warms and dims your screen between two times with gentle fading, per monitor, and returns it to normal on exit. HDR screens may ignore it.
+
+**What's new in 1.101:** First public release.
+
+**[Download Night-Light-Scheduler.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Night-Light-Scheduler.exe)** - version 1.101, 200 KB
+
+### PC Power Cost Calculator
+
+PC Power Cost Calculator estimates what a computer costs to run from the watts, hours and price you give. It does not measure your computer.
+
+**What's new in 1.102:** First public release.
+
+**[Download PC-Power-Cost-Calculator.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/PC-Power-Cost-Calculator.exe)** - version 1.102, 200 KB
+
+### Performance Logger
+
+Performance Logger records Windows performance counters over hours or days, graphs up to eight together and keeps each recording as a CSV file.
+
+**What's new in 1.101:** First public release.
+
+**[Download Performance-Logger.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Performance-Logger.exe)** - version 1.101, 216 KB
+
+### Printer Test Tool
+
+Printer Test Tool prints color, nozzle, alignment, gray, text and edge test sheets with advice on what to look for. It does not clean print heads.
+
+**What's new in 1.102:** First public release.
+
+**[Download Printer-Test-Tool.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Printer-Test-Tool.exe)** - version 1.102, 209 KB
+
+### Screen Test
+
+Screen Test fills a screen with colors, gradients and patterns to find dead pixels and backlight faults.
+
+**What's new in 1.102:** First public release.
+
+**[Download Screen-Test.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Screen-Test.exe)** - version 1.102, 200 KB
+
+### System Monitor Widget
+
+System Monitor Widget is a small always-on-top overlay with processor, memory, disk and network graphs that you can place anywhere.
+
+**What's new in 1.101:** First public release.
+
+**[Download System-Monitor-Widget.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/System-Monitor-Widget.exe)** - version 1.101, 200 KB
+
+### Temperature Logger
+
+Temperature Logger records the temperatures Windows and NVIDIA graphics report, graphs them and warns above your limit. Many motherboard sensors and fan speeds are not available.
+
+**What's new in 1.101:** First public release.
+
+**[Download Temperature-Logger.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Temperature-Logger.exe)** - version 1.101, 223 KB
+
+### Uptime & Crash Reporter
+
+Uptime & Crash Reporter reads the Windows log for starts, shutdowns, blue screens and sudden stops and suggests what to check. The causes are likely ones, not certain.
+
+**What's new in 1.101:** First public release.
+
+**[Download Uptime-Crash-Reporter.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Uptime-Crash-Reporter.exe)** - version 1.101, 206 KB
+
+### USB Device Viewer
+
+USB Device Viewer lists what is plugged into USB with maker, speed, power requested and driver. It changes nothing.
+
+**What's new in 1.102:** First public release.
+
+**[Download USB-Device-Viewer.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/USB-Device-Viewer.exe)** - version 1.102, 204 KB
+
+## Health, Home & Hobby
+
+### BMI & Body Metrics Tracker
+
+BMI & Body Metrics Tracker logs weight and measurements and charts progress toward a goal. BMI is a rough guide for adults only.
+
+**What's new in 1.102:** First public release.
+
+**[Download BMI-Body-Metrics-Tracker.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/BMI-Body-Metrics-Tracker.exe)** - version 1.102, 232 KB
+
+### Health Log
+
+Health Log records blood pressure, blood sugar, weight, symptoms and more, charts them and makes a report for your doctor. It does not judge readings or give medical advice.
+
+**What's new in 1.101:** First public release.
+
+**[Download Health-Log.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Health-Log.exe)** - version 1.101, 215 KB
+
+### Hobby Collection Cataloger
+
+Hobby Collection Cataloger records coins, cards, models and other collections with photos and value history and makes an inventory report.
+
+**What's new in 1.101:** First public release.
+
+**[Download Hobby-Collection-Cataloger.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Hobby-Collection-Cataloger.exe)** - version 1.101, 236 KB
+
+### Home Maintenance Scheduler
+
+Home Maintenance Scheduler reminds you of household chores such as filters and smoke alarms while it is running, keeps a history and makes a calendar file.
+
+**What's new in 1.101:** First public release.
+
+**[Download Home-Maintenance-Scheduler.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Home-Maintenance-Scheduler.exe)** - version 1.101, 206 KB
+
+### Interval Workout Timer
+
+Interval Workout Timer runs HIIT, Tabata and custom intervals with beeps, a full-screen display and saved workouts.
+
+**What's new in 1.102:** First public release.
+
+**[Download Interval-Workout-Timer.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Interval-Workout-Timer.exe)** - version 1.102, 218 KB
+
+### Music Practice Log
+
+Music Practice Log times and records practice by instrument and piece with goals, streaks and charts.
+
+**What's new in 1.102:** First public release.
+
+**[Download Music-Practice-Log.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Music-Practice-Log.exe)** - version 1.102, 225 KB
+
+### Nutrition Tracker
+
+Nutrition Tracker tracks calories and nutrients from built-in and custom foods against daily goals. Built-in values are rounded guides, not dietary advice.
+
+**What's new in 1.101:** First public release.
+
+**[Download Nutrition-Tracker.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Nutrition-Tracker.exe)** - version 1.101, 242 KB
+
+### Photography Calculators
+
+Photography Calculators works out depth of field, hyperfocal distance, field of view and equivalent exposures from the standard formulas.
+
+**What's new in 1.102:** First public release.
+
+**[Download Photography-Calculators.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Photography-Calculators.exe)** - version 1.102, 204 KB
+
+### Sewing & Knitting Calculator
+
+Sewing & Knitting Calculator works out stitches, rows, yarn, increases and decreases and fabric length. Buy a little extra.
+
+**What's new in 1.102:** First public release.
+
+**[Download Sewing-Knitting-Calculator.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Sewing-Knitting-Calculator.exe)** - version 1.102, 204 KB
+
+### Sky & Moon Viewer
+
+Sky & Moon Viewer shows sunrise, sunset, moon phase, planet times and a sky map for any place and date, working offline.
+
+**What's new in 1.101:** First public release.
+
+**[Download Sky-Moon-Viewer.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Sky-Moon-Viewer.exe)** - version 1.101, 209 KB
+
+### Sleep Log
+
+Sleep Log records when you go to bed and wake up and shows averages, sleep debt and a chart. It gives no medical advice.
+
+**What's new in 1.101:** First public release.
+
+**[Download Sleep-Log.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Sleep-Log.exe)** - version 1.101, 214 KB
+
+### Smart Home Dashboard
+
+Smart Home Dashboard controls Shelly, Tasmota, WLED and Philips Hue devices on your own network from one window. Devices that need a password are not supported.
+
+**What's new in 1.101:** First public release.
+
+**[Download Smart-Home-Dashboard.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Smart-Home-Dashboard.exe)** - version 1.101, 216 KB
+
+### Utility Bill Tracker
+
+Utility Bill Tracker records utility bills and charts usage, cost and change against earlier months and years.
+
+**What's new in 1.101:** First public release.
+
+**[Download Utility-Bill-Tracker.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Utility-Bill-Tracker.exe)** - version 1.101, 236 KB
+
+### Water Intake Reminder
+
+Water Intake Reminder logs glasses with one click, shows progress against your goal and reminds you while it is running.
+
+**What's new in 1.102:** First public release.
+
+**[Download Water-Intake-Reminder.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Water-Intake-Reminder.exe)** - version 1.102, 232 KB
+
+### Weather Dashboard
+
+Weather Dashboard shows forecasts and alerts for your saved places from the US National Weather Service, so it covers the United States and its territories only.
+
+**What's new in 1.101:** First public release.
+
+**[Download Weather-Dashboard.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Weather-Dashboard.exe)** - version 1.101, 232 KB
+
+### Woodworking Cut List Optimizer
+
+Woodworking Cut List Optimizer arranges your parts on boards and sheets to reduce waste, allowing for the saw cut and grain, and draws each sheet. It cannot promise the very best layout.
+
+**What's new in 1.101:** First public release.
+
+**[Download Woodworking-Cut-List-Optimizer.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Woodworking-Cut-List-Optimizer.exe)** - version 1.101, 208 KB
 
 ## Image & Graphics
 
@@ -685,6 +2579,14 @@ Data Usage Logger adds up what your PC downloads and uploads by day and plan mon
 
 **[Download Data-Usage-Logger.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Data-Usage-Logger.exe)** - version 1.101, 227 KB
 
+### Domain Expiry Tracker
+
+Domain Expiry Tracker keeps your domains with their expiry dates and warns about the ones coming due when you open it. It looks up the date and registrar from the public registry, and you can type a date where a registry does not publish one. Check important dates with your registrar.
+
+**What's new in 1.101:** First public release.
+
+**[Download Domain-Expiry-Tracker.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Domain-Expiry-Tracker.exe)** - version 1.101, 202 KB
+
 ### Download Manager
 
 Download Manager downloads files in several pieces at once where the server allows it, with a queue, pause and resume, scheduled starts and a virus scan of finished files. It opens nothing by itself and overwrites nothing. It does not handle sign-in pages or video sites.
@@ -733,6 +2635,22 @@ Local Network Scanner lists the devices that answer on your own network with the
 
 **[Download Local-Network-Scanner.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Local-Network-Scanner.exe)** - version 1.101, 204 KB
 
+### Mini Web Server
+
+Mini Web Server serves a folder as a website so you can try pages or pass files, and lists the requests. It is for this PC only unless you allow your network, only reads files, and refuses hidden files and system folders. It has no password or encryption, so do not use it for private things or the open internet.
+
+**What's new in 1.102:** First public release.
+
+**[Download Mini-Web-Server.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Mini-Web-Server.exe)** - version 1.102, 208 KB
+
+### Network Profile Switcher
+
+Network Profile Switcher saves profiles for IP address, DNS servers and proxy for each network connection, such as home and office. It can fill a profile from your present settings, shows the exact commands, asks before applying, and can undo. Changing network settings asks Windows for administrator rights.
+
+**What's new in 1.101:** First public release.
+
+**[Download Network-Profile-Switcher.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Network-Profile-Switcher.exe)** - version 1.101, 242 KB
+
 ### Ping & Traceroute Visualizer
 
 Ping & Traceroute Visualizer shows every step on the way to an address, with loss and times updating live, says in words where trouble starts and makes a report for your provider. Some routers and networks ignore pings, so not every loss is a fault.
@@ -749,6 +2667,46 @@ Port Scanner checks this PC or a device on your own network for open ports, says
 
 **[Download Port-Scanner.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Port-Scanner.exe)** - version 1.101, 202 KB
 
+### Remote Desktop Manager
+
+Remote Desktop Manager keeps your remote desktop connections in folders with search and opens them in tabs, or in Windows' own Remote Desktop window. Passwords are optional and kept in an encrypted vault behind a master password that locks itself. A forgotten master password cannot be recovered, and the other computer needs Remote Desktop switched on.
+
+**What's new in 1.101:** First public release.
+
+**[Download Remote-Desktop-Manager.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Remote-Desktop-Manager.exe)** - version 1.101, 222 KB
+
+### SSL Certificate Checker
+
+SSL Certificate Checker checks the certificate of every domain in your list and shows the days left, expiry date, issuer, names covered and protocol, flagging expired, soon-to-expire, wrong-name and untrusted ones. Other ports can be given, and results save as CSV. Mail servers that use STARTTLS are not handled.
+
+**What's new in 1.101:** First public release.
+
+**[Download SSL-Certificate-Checker.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/SSL-Certificate-Checker.exe)** - version 1.101, 197 KB
+
+### Subnet Calculator
+
+Subnet Calculator gives the network, mask, broadcast, host range and host count for an address and prefix, splits a network into smaller ones, and turns a range of addresses into the fewest CIDR blocks. It only does arithmetic and never touches your network. IPv4 only.
+
+**What's new in 1.102:** First public release.
+
+**[Download Subnet-Calculator.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Subnet-Calculator.exe)** - version 1.102, 196 KB
+
+### Wake-on-LAN Tool
+
+Wake-on-LAN Tool wakes a sleeping or switched-off PC from another PC on the same network. Keep a list of devices with their MAC addresses, then wake one, several or all of them, and optionally watch until each one answers. The PC being woken must have Wake-on-LAN switched on, is normally on a cable, and has to be on the same local network.
+
+**What's new in 1.102:** First public release.
+
+**[Download Wake-on-LAN-Tool.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Wake-on-LAN-Tool.exe)** - version 1.102, 214 KB
+
+### Webhook Tester
+
+Webhook Tester listens on a port and shows every request sent to it, with method, path, headers and body, and sends back the reply you choose. It checks HMAC signatures, copies a request as a cURL command, forwards it or saves them all. It listens only on your own PC unless you open it to your network.
+
+**What's new in 1.101:** First public release.
+
+**[Download Webhook-Tester.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Webhook-Tester.exe)** - version 1.101, 204 KB
+
 ### Website Uptime Monitor
 
 Website Uptime Monitor checks your websites every few minutes and alerts you with a sound and pop-up, or e-mail, when one goes down and comes back, keeping uptime figures and a log. It watches only while it is running.
@@ -764,6 +2722,330 @@ Wi-Fi Profile Manager lists your saved Wi-Fi networks, flags weak security, chan
 **What's new in 1.101:** First public release.
 
 **[Download Wi-Fi-Profile-Manager.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Wi-Fi-Profile-Manager.exe)** - version 1.101, 206 KB
+
+## Office & Documents
+
+### Barcode & Label Maker
+
+Barcode & Label Maker makes common barcodes and QR codes, saves them as PNG or SVG, and prints lists or numbered series onto label sheets. Barcode numbers for goods sold in shops must be bought from GS1.
+
+**What's new in 1.101:** First public release.
+
+**[Download Barcode-Label-Maker.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Barcode-Label-Maker.exe)** - version 1.101, 266 KB
+
+### Batch Scan Helper
+
+Batch Scan Helper collects pages from your scanner or from pictures, straightens and cleans them, lets you reorder them and saves one named PDF.
+
+**What's new in 1.101:** First public release.
+
+**[Download Batch-Scan-Helper.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Batch-Scan-Helper.exe)** - version 1.101, 234 KB
+
+### Document Archive Search
+
+Document Archive Search indexes the folders you choose and finds words inside Word, PDF, web and text files as you type, with a snippet of each match. The index stays on your computer, unencrypted.
+
+**What's new in 1.101:** First public release.
+
+**[Download Document-Archive-Search.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Document-Archive-Search.exe)** - version 1.101, 246 KB
+
+### Document Converter
+
+Document Converter converts Word, RTF, HTML, Markdown and plain text files into any of those formats, many at once, keeping headings, lists, tables and links. Pictures and page layout are not carried over.
+
+**What's new in 1.101:** First public release.
+
+**[Download Document-Converter.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Document-Converter.exe)** - version 1.101, 291 KB
+
+### Document Version Tracker
+
+Document Version Tracker saves numbered copies of important files with notes whenever you ask, shows which have changed, and restores an earlier one without losing the current one. It is not a backup against disk failure.
+
+**What's new in 1.101:** First public release.
+
+**[Download Document-Version-Tracker.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Document-Version-Tracker.exe)** - version 1.101, 198 KB
+
+### DOCX Batch Find & Replace
+
+DOCX Batch Find & Replace finds and replaces text in many Word documents at once, keeping the formatting, and can count matches first. Save changed copies, or change the originals with backups and undo. Old .doc files are not supported.
+
+**What's new in 1.101:** First public release.
+
+**[Download DOCX-Batch-Find-Replace.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/DOCX-Batch-Find-Replace.exe)** - version 1.101, 198 KB
+
+### eBook Reader
+
+eBook Reader keeps a library of EPUB and PDF books with contents, bookmarks, highlights and light, sepia and dark themes. EPUB pictures are not shown and copy-protected books cannot be opened.
+
+**What's new in 1.101:** First public release.
+
+**[Download eBook-Reader.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/eBook-Reader.exe)** - version 1.101, 350 KB
+
+### Envelope & Label Printer
+
+Envelope & Label Printer keeps an address list, imports CSV, Excel and vCard files, and prints envelopes or label sheets, or saves them as PDF. Try a page on plain paper first.
+
+**What's new in 1.101:** First public release.
+
+**[Download Envelope-Label-Printer.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Envelope-Label-Printer.exe)** - version 1.101, 240 KB
+
+### Image to PDF Converter
+
+Image to PDF Converter turns photos and scans into one PDF, one picture to a page, with the order, page size and margins you choose. JPEG photos go in as they are, including any hidden details such as where they were taken.
+
+**What's new in 1.102:** First public release.
+
+**[Download Image-to-PDF-Converter.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Image-to-PDF-Converter.exe)** - version 1.102, 290 KB
+
+### Letterhead & Template Manager
+
+Letterhead & Template Manager keeps your templates in one list and opens a fresh dated copy with a double-click, filling your company details into text, rich text and web templates. Office files are copied as they are.
+
+**What's new in 1.102:** First public release.
+
+**[Download Letterhead-Template-Manager.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Letterhead-Template-Manager.exe)** - version 1.102, 242 KB
+
+### OCR Text Reader
+
+OCR Text Reader reads text from pictures and scanned PDFs using the reader built into Windows, and saves it as text or a searchable PDF. Check the result against the original, since handwriting and poor scans are often read wrongly.
+
+**What's new in 1.101:** First public release.
+
+**[Download OCR-Text-Reader.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/OCR-Text-Reader.exe)** - version 1.101, 251 KB
+
+### PDF Compressor
+
+PDF Compressor makes PDF files smaller with four quality presets and shows the sizes before and after, for single files or folders. Originals are never changed. Signed and password-protected files are left alone, and text-only PDFs may shrink very little.
+
+**What's new in 1.101:** First public release.
+
+**[Download PDF-Compressor.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/PDF-Compressor.exe)** - version 1.101, 240 KB
+
+### PDF Extractor
+
+PDF Extractor pulls the text, pictures, single pages, chosen pages or page images out of many PDFs at once. Scanned pages have no text to extract, and a file's no-copying restriction is respected unless you give its permissions password.
+
+**What's new in 1.101:** First public release.
+
+**[Download PDF-Extractor.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/PDF-Extractor.exe)** - version 1.101, 254 KB
+
+### PDF Merger & Splitter
+
+PDF Merger & Splitter combines PDFs in any order with chosen pages, or splits one by page, range or bookmark, without losing quality and without changing the originals. Password-protected PDFs cannot be opened.
+
+**What's new in 1.102:** First public release.
+
+**[Download PDF-Merger-Splitter.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/PDF-Merger-Splitter.exe)** - version 1.102, 239 KB
+
+### PDF Page Organizer
+
+PDF Page Organizer shows every page as a small picture so you can drag, rotate, delete and insert pages, or save just the ones you select. Nothing changes on disk until you save, and it will not save over the original.
+
+**What's new in 1.102:** First public release.
+
+**[Download PDF-Page-Organizer.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/PDF-Page-Organizer.exe)** - version 1.102, 235 KB
+
+### PDF Protect & Unlock
+
+PDF Protect & Unlock adds passwords and restrictions to copies of your PDFs, or removes protection when you know the password. It does not guess or break passwords, restrictions are not strong security, and a forgotten password cannot be recovered.
+
+**What's new in 1.101:** First public release.
+
+**[Download PDF-Protect-Unlock.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/PDF-Protect-Unlock.exe)** - version 1.101, 234 KB
+
+### PDF Signature Stamper
+
+PDF Signature Stamper places your drawn or picture signature, initials, date or short text on a PDF page and saves a signed copy. It is a picture, not a certificate signature, and your saved signature is not encrypted.
+
+**What's new in 1.101:** First public release.
+
+**[Download PDF-Signature-Stamper.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/PDF-Signature-Stamper.exe)** - version 1.101, 246 KB
+
+### PDF Viewer & Annotator
+
+PDF Viewer & Annotator reads PDFs with zoom and bookmarks, lets you highlight, add notes, draw, fill form fields and add a drawn or picture signature, and saves a marked copy. The signature is not a certificate signature, and there is no text search yet.
+
+**What's new in 1.101:** First public release.
+
+**[Download PDF-Viewer-Annotator.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/PDF-Viewer-Annotator.exe)** - version 1.101, 256 KB
+
+### Print Queue Manager
+
+Print Queue Manager shows the jobs waiting on your printers, pauses, cancels or moves them, and repairs a stuck queue. The repair discards waiting jobs on every printer and needs administrator permission.
+
+**What's new in 1.102:** First public release.
+
+**[Download Print-Queue-Manager.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Print-Queue-Manager.exe)** - version 1.102, 219 KB
+
+### Template Document Generator
+
+Template Document Generator fills the placeholders in a Word, text, Markdown or HTML template from a form, or makes one document for every row of a CSV or Excel file. Existing files are never overwritten.
+
+**What's new in 1.101:** First public release.
+
+**[Download Template-Document-Generator.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Template-Document-Generator.exe)** - version 1.101, 250 KB
+
+## Personal Organization & Life
+
+### Birthday and Anniversary Reminder
+
+Birthday and Anniversary Reminder keeps birthdays, anniversaries and other yearly dates with notes and gift ideas, and shows what is coming up when you open it. It does not run in the background.
+
+**What's new in 1.102:** First public release.
+
+**[Download Birthday-and-Anniversary-Reminder.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Birthday-and-Anniversary-Reminder.exe)** - version 1.102, 207 KB
+
+### Collection Tracker
+
+Collection Tracker catalogs books, movies, games, music and more with ratings, a wishlist and a record of what you have lent and to whom.
+
+**What's new in 1.101:** First public release.
+
+**[Download Collection-Tracker.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Collection-Tracker.exe)** - version 1.101, 234 KB
+
+### Envelope Budget
+
+Envelope Budget gives every unit of income a job, carries what is left to the next month and imports bank CSV files. No bank connection; data stays on this computer.
+
+**What's new in 1.101:** First public release.
+
+**[Download Envelope-Budget.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Envelope-Budget.exe)** - version 1.101, 262 KB
+
+### Family Calendar & Chore Chart
+
+Family Calendar & Chore Chart is a shared calendar on one computer with a color for each person, rotating chores, reward points and printable charts. It does not sync or send reminders.
+
+**What's new in 1.101:** First public release.
+
+**[Download Family-Calendar-Chore-Chart.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Family-Calendar-Chore-Chart.exe)** - version 1.101, 246 KB
+
+### Family Tree Builder
+
+Family Tree Builder records people, parents, marriages, photos and sources, draws ancestor and descendant charts to print or save, and imports and exports GEDCOM. Exports include details of living people.
+
+**What's new in 1.101:** First public release.
+
+**[Download Family-Tree-Builder.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Family-Tree-Builder.exe)** - version 1.101, 298 KB
+
+### Garden Planner
+
+Garden Planner lays out beds to scale, records sowing and harvest dates and watering, and lists what needs doing in the next two weeks. You enter the dates; it has no planting calendar.
+
+**What's new in 1.101:** First public release.
+
+**[Download Garden-Planner.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Garden-Planner.exe)** - version 1.101, 232 KB
+
+### Gift Idea Tracker
+
+Gift Idea Tracker keeps gift ideas for each person with prices, links and status from idea to given, and totals what you plan to spend and have spent against a budget.
+
+**What's new in 1.102:** First public release.
+
+**[Download Gift-Idea-Tracker.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Gift-Idea-Tracker.exe)** - version 1.102, 212 KB
+
+### Home Inventory Cataloger
+
+Home Inventory Cataloger records your belongings with rooms, values, serial numbers and photos, totals them and prints an insurance report. Values are the ones you type.
+
+**What's new in 1.101:** First public release.
+
+**[Download Home-Inventory-Cataloger.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Home-Inventory-Cataloger.exe)** - version 1.101, 235 KB
+
+### Meal Planner & Shopping List
+
+Meal Planner & Shopping List lets you pick meals for each day and builds one shopping list for the week, adding up matching ingredients and grouping them by aisle. Different units are not converted into each other.
+
+**What's new in 1.101:** First public release.
+
+**[Download Meal-Planner-Shopping-List.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Meal-Planner-Shopping-List.exe)** - version 1.101, 254 KB
+
+### Medication Reminder
+
+Medication Reminder lists medicines with times, reminds you, records doses taken or skipped and shows when you are running low. It is a memory aid, not a medical device, and reminds only while running.
+
+**What's new in 1.102:** First public release.
+
+**[Download Medication-Reminder.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Medication-Reminder.exe)** - version 1.102, 236 KB
+
+### Moving & Event Checklist Manager
+
+Moving & Event Checklist Manager keeps checklists with due dates and who does what, starting from ready-made lists for moving, parties, weddings or holidays that you can reuse.
+
+**What's new in 1.102:** First public release.
+
+**[Download Moving-Event-Checklist-Manager.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Moving-Event-Checklist-Manager.exe)** - version 1.102, 232 KB
+
+### Net Worth Dashboard
+
+Net Worth Dashboard records balances of your accounts, property and debts by date and charts your net worth over time. It does not connect to any bank.
+
+**What's new in 1.101:** First public release.
+
+**[Download Net-Worth-Dashboard.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Net-Worth-Dashboard.exe)** - version 1.101, 268 KB
+
+### Personal Dashboard
+
+Personal Dashboard shows tiles for weather, tasks, your own events, notes and quick links that you arrange. Weather is off until you type a town, which is then sent to the Open-Meteo weather service.
+
+**What's new in 1.101:** First public release.
+
+**[Download Personal-Dashboard.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Personal-Dashboard.exe)** - version 1.101, 250 KB
+
+### Personal Journal
+
+Personal Journal is a private dated diary with mood, tags and search, saved encrypted behind a master password that locks itself. A forgotten password cannot be recovered.
+
+**What's new in 1.101:** First public release.
+
+**[Download Personal-Journal.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Personal-Journal.exe)** - version 1.101, 216 KB
+
+### Pet Care Tracker
+
+Pet Care Tracker keeps feeding times, vet visits, vaccines, medicines and a weight chart for each pet. Reminders come only while it is running; ask your vet when treatments are due.
+
+**What's new in 1.102:** First public release.
+
+**[Download Pet-Care-Tracker.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Pet-Care-Tracker.exe)** - version 1.102, 228 KB
+
+### Recipe Manager
+
+Recipe Manager stores recipes with ingredients, method, tags, notes and a photo, searches them, scales amounts for any number of people and prints recipe cards.
+
+**What's new in 1.101:** First public release.
+
+**[Download Recipe-Manager.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Recipe-Manager.exe)** - version 1.101, 244 KB
+
+### Travel Planner & Packing List
+
+Travel Planner & Packing List keeps trips with a dated itinerary, bookings and costs, plus reusable packing lists you can print. It does not book anything or go online.
+
+**What's new in 1.101:** First public release.
+
+**[Download Travel-Planner-Packing-List.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Travel-Planner-Packing-List.exe)** - version 1.101, 246 KB
+
+### Vehicle Maintenance Log
+
+Vehicle Maintenance Log records services and repairs for each vehicle, shows what is overdue or due soon by distance or date, and totals the cost. It does not pop up reminders.
+
+**What's new in 1.101:** First public release.
+
+**[Download Vehicle-Maintenance-Log.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Vehicle-Maintenance-Log.exe)** - version 1.101, 236 KB
+
+### Warranty & Receipt Tracker
+
+Warranty & Receipt Tracker records what you bought with price, warranty length and a copy of the receipt, shows days of cover left and warns you when it is opened about those ending soon.
+
+**What's new in 1.101:** First public release.
+
+**[Download Warranty-Receipt-Tracker.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Warranty-Receipt-Tracker.exe)** - version 1.101, 232 KB
+
+### Workout Logger
+
+Workout Logger records exercises, sets, reps and weights, marks new personal bests and draws progress charts. Your data stays on this computer.
+
+**What's new in 1.101:** First public release.
+
+**[Download Workout-Logger.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Workout-Logger.exe)** - version 1.101, 234 KB
 
 ## Productivity & Time
 
@@ -1391,6 +3673,22 @@ Word Counter counts words, characters, sentences, paragraphs and lines as you ty
 
 ## Web & Content Tools
 
+### Bookmark Organizer
+
+Bookmark Organizer keeps your web addresses with tags and search, imports them from a browser export file and checks which links are moved or broken. Nothing is deleted automatically.
+
+**What's new in 1.102:** First public release.
+
+**[Download Bookmark-Organizer.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Bookmark-Organizer.exe)** - version 1.102, 274 KB
+
+### Broken Link Checker
+
+Broken Link Checker crawls your website and lists broken links, redirects and slow pages with where each appears, with CSV export. Links added by scripts are not seen.
+
+**What's new in 1.102:** First public release.
+
+**[Download Broken-Link-Checker.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Broken-Link-Checker.exe)** - version 1.102, 248 KB
+
 ### Contrast Checker
 
 Contrast Checker tests whether a text color is readable on a background color under the WCAG 2.1 accessibility levels. You see the ratio, a live preview and a pass or fail for each level, with nearby colors that would pass if yours does not. Paste a list to check a whole palette at once.
@@ -1415,6 +3713,22 @@ Email Signature Generator builds a tidy email signature from your details, logo,
 
 **[Download Email-Signature-Generator.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Email-Signature-Generator.exe)** - version 1.102, 205 KB
 
+### HTML Editor with Live Preview
+
+HTML Editor with Live Preview edits web pages with tag suggestions, a live preview and publishing by SFTP or FTP. The preview uses Windows' older built-in engine, and the password is never saved.
+
+**What's new in 1.101:** First public release.
+
+**[Download HTML-Editor-with-Live-Preview.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/HTML-Editor-with-Live-Preview.exe)** - version 1.101, 229 KB
+
+### HTML Email Builder
+
+HTML Email Builder puts together email layouts from blocks with a live preview and exports the HTML. It does not send email, and pictures must already be on the web.
+
+**What's new in 1.101:** First public release.
+
+**[Download HTML-Email-Builder.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/HTML-Email-Builder.exe)** - version 1.101, 227 KB
+
 ### Keyword Density Analyzer
 
 Keyword Density Analyzer counts how often words and two or three word phrases appear in pasted text, a file or a web page. It shows each one's share of the text, flags words used more than a limit you set, and for web pages shows whether a keyword is in the title, description or headings. Results can be saved or copied to a spreadsheet.
@@ -1422,6 +3736,14 @@ Keyword Density Analyzer counts how often words and two or three word phrases ap
 **What's new in 1.102:** New program icon, and a Donate $1 button in the About box and along the bottom of the window.
 
 **[Download Keyword-Density-Analyzer.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Keyword-Density-Analyzer.exe)** - version 1.102, 212 KB
+
+### Landing Page Builder
+
+Landing Page Builder makes one-page websites from blocks and templates, with a contact form, and exports a page you upload yourself.
+
+**What's new in 1.101:** First public release.
+
+**[Download Landing-Page-Builder.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Landing-Page-Builder.exe)** - version 1.101, 222 KB
 
 ### Meta Tag Generator
 
@@ -1431,6 +3753,22 @@ Meta Tag Generator writes the title, description, social sharing and other tags 
 
 **[Download Meta-Tag-Generator.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Meta-Tag-Generator.exe)** - version 1.102, 220 KB
 
+### Page Speed Reporter
+
+Page Speed Reporter loads one web page and reports response time, size, compression, caching, redirects and every file it uses, in plain English. It does not run the page's scripts.
+
+**What's new in 1.102:** First public release.
+
+**[Download Page-Speed-Reporter.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Page-Speed-Reporter.exe)** - version 1.102, 286 KB
+
+### Point-and-Click Web Scraper
+
+Point-and-Click Web Scraper lets you click the data you want on a page and saves it to CSV, following next-page links and obeying the site's robots.txt. Pages that fill in only with scripts come up empty.
+
+**What's new in 1.101:** First public release.
+
+**[Download Point-and-Click-Web-Scraper.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Point-and-Click-Web-Scraper.exe)** - version 1.101, 270 KB
+
 ### Robots and Htaccess Generator
 
 Robots and Htaccess Generator builds robots.txt and .htaccess files from checkboxes. Block chosen folders or AI training crawlers, set up redirects, security headers, compression and caching, and check an existing robots.txt for mistakes or test which pages it blocks. The .htaccess file is for Apache and LiteSpeed servers only, so keep a copy of your old one before replacing it.
@@ -1438,6 +3776,14 @@ Robots and Htaccess Generator builds robots.txt and .htaccess files from checkbo
 **What's new in 1.102:** New program icon, and a Donate $1 button in the About box and along the bottom of the window.
 
 **[Download Robots-and-Htaccess-Generator.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Robots-and-Htaccess-Generator.exe)** - version 1.102, 210 KB
+
+### RSS Reader
+
+RSS Reader subscribes to feeds, sorts them into folders, searches them and saves articles to read offline. It shows the text each feed provides, which may be only a summary.
+
+**What's new in 1.103:** First public release.
+
+**[Download RSS-Reader.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/RSS-Reader.exe)** - version 1.103, 284 KB
 
 ### SEO Page Checker
 
@@ -1447,6 +3793,22 @@ SEO Page Checker examines one web page for common search engine problems and giv
 
 **[Download SEO-Page-Checker.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/SEO-Page-Checker.exe)** - version 1.102, 224 KB
 
+### Sitemap Generator
+
+Sitemap Generator crawls your website and writes a sitemap.xml with the pages you choose. It finds only pages reachable by links and does not submit anything to search engines.
+
+**What's new in 1.102:** First public release.
+
+**[Download Sitemap-Generator.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Sitemap-Generator.exe)** - version 1.102, 250 KB
+
+### Static Site Builder
+
+Static Site Builder turns Markdown pages and posts and one HTML template into a finished website folder you can upload to any host, with an optional sitemap and RSS feed.
+
+**What's new in 1.101:** First public release.
+
+**[Download Static-Site-Builder.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Static-Site-Builder.exe)** - version 1.101, 236 KB
+
 ### UTM Link Builder
 
 UTM Link Builder makes campaign-tracking links for one web address or a whole list at once. It tidies your source, medium and campaign names, keeps anything already in the address, replaces old tracking tags and can read the tags back from a link you paste. Save links to a history and export it as a spreadsheet file.
@@ -1454,6 +3816,22 @@ UTM Link Builder makes campaign-tracking links for one web address or a whole li
 **What's new in 1.102:** New program icon, and a Donate $1 button in the About box and along the bottom of the window.
 
 **[Download UTM-Link-Builder.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/UTM-Link-Builder.exe)** - version 1.102, 169 KB
+
+### Web Image Optimizer
+
+Web Image Optimizer makes smaller copies of pictures for the web by resizing and recompressing, and removes hidden camera and location data by default. Your originals are never changed.
+
+**What's new in 1.102:** First public release.
+
+**[Download Web-Image-Optimizer.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Web-Image-Optimizer.exe)** - version 1.102, 224 KB
+
+### Website Archiver
+
+Website Archiver downloads a site's pages and pictures for offline reading with a depth limit, respecting the site's rules. Pages built by scripts may not work, and copy only sites you are allowed to.
+
+**What's new in 1.101:** First public release.
+
+**[Download Website-Archiver.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Website-Archiver.exe)** - version 1.101, 256 KB
 
 ---
 
