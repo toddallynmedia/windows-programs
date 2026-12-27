@@ -257,9 +257,9 @@ PowerShell Script Manager keeps your scripts in a library with an editor and box
 
 Scheduled Email Sender sends a message with attachments at the date and time you pick through your own mail account. It must be open, your password is never written to disk, and services without app passwords will not work.
 
-**What's new in 1.101:** First public release.
+**What's new in 1.102:** Fixes secure connections to mail servers.
 
-**[Download Scheduled-Email-Sender.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Scheduled-Email-Sender.exe)** - version 1.101, 222 KB
+**[Download Scheduled-Email-Sender.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Scheduled-Email-Sender.exe)** - version 1.102, 222 KB
 
 ### Screen Text Watcher
 
@@ -419,9 +419,9 @@ Disk Imaging Utility copies a drive or disk into a compressed image with checksu
 
 Email Backup Exporter saves your mail as ordinary .eml files from a mail server, Thunderbird or mbox files, with search and export. Accounts that require a browser sign-in cannot be connected directly.
 
-**What's new in 1.101:** First public release.
+**What's new in 1.102:** Fixes secure connections to mail servers.
 
-**[Download Email-Backup-Exporter.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Email-Backup-Exporter.exe)** - version 1.101, 216 KB
+**[Download Email-Backup-Exporter.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Email-Backup-Exporter.exe)** - version 1.102, 216 KB
 
 ### Encrypted Backup Vault
 
@@ -679,9 +679,9 @@ Cooking Measure Converter converts cups, spoons, grams and ounces, including vol
 
 Currency Converter converts between currencies using the European Central Bank's daily reference rates, with favorites, a 90-day chart and the last rates kept for offline use. Your bank's rates will differ.
 
-**What's new in 1.101:** First public release.
+**What's new in 1.102:** Fixes getting the latest rates over a secure connection.
 
-**[Download Currency-Converter.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Currency-Converter.exe)** - version 1.101, 208 KB
+**[Download Currency-Converter.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Currency-Converter.exe)** - version 1.102, 209 KB
 
 ### Date & Age Calculator
 
@@ -2395,9 +2395,9 @@ Sleep Log records when you go to bed and wake up and shows averages, sleep debt 
 
 Smart Home Dashboard controls Shelly, Tasmota, WLED and Philips Hue devices on your own network from one window. Devices that need a password are not supported.
 
-**What's new in 1.101:** First public release.
+**What's new in 1.102:** Uses current secure connections with devices that need HTTPS.
 
-**[Download Smart-Home-Dashboard.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Smart-Home-Dashboard.exe)** - version 1.101, 216 KB
+**[Download Smart-Home-Dashboard.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Smart-Home-Dashboard.exe)** - version 1.102, 216 KB
 
 ### Utility Bill Tracker
 
