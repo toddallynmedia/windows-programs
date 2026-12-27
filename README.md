@@ -7,7 +7,7 @@ Small programs for Windows 10 and 11. Each one is a single .exe: download it and
 
 The programs are not code-signed, so Windows may show "Windows protected your PC" the first time you run one. If you trust it, choose **More info**, then **Run anyway**. To check a download, compare it with [SHA256SUMS.txt](https://github.com/toddallynmedia/windows-programs/releases/download/programs/SHA256SUMS.txt).
 
-**497 programs**
+**496 programs**
 
 ## AI & Smart Tools
 
@@ -972,16 +972,6 @@ Unit Converter converts between units of length, weight, volume, temperature, ar
 **What's new in 1.102:** New program icon, and a Donate $1 button in the About box and along the bottom of the window.
 
 **[Download Unit-Converter.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Unit-Converter.exe)** - version 1.102, 158 KB
-
-## Company Tools
-
-### Program Tracker
-
-Program Tracker is the tool we use to keep track of our own programs, their versions, icons, checks and sign-off. It reads a folder of projects laid out the way ours is.
-
-**What's new in 1.104:** First public release.
-
-**[Download Program-Tracker.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Program-Tracker.exe)** - version 1.104, 212 KB
 
 ## Content Creator & Media Business
 
