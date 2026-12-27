@@ -337,11 +337,11 @@ App Settings Backup saves the settings of programs such as Notepad++, Visual Stu
 
 ### Archive Browser
 
-Archive Browser looks inside ZIP and TAR style archives without unpacking them, previews files and extracts just what you need, refusing names that try to escape the chosen folder. It cannot open 7z or RAR.
+Archive Browser looks inside ZIP, 7z, RAR and TAR style archives without unpacking them, previews files and extracts just what you need, refusing names that try to escape the chosen folder. Password-protected archives cannot be opened.
 
-**What's new in 1.102:** First public release.
+**What's new in 2.000:** Now opens 7z, RAR, TAR.BZ2 and TAR.XZ archives.
 
-**[Download Archive-Browser.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Archive-Browser.exe)** - version 1.102, 258 KB
+**[Download Archive-Browser.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Archive-Browser.exe)** - version 2.000, 266 KB
 
 ### Archive Manager
 
