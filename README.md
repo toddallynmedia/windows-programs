@@ -1835,11 +1835,11 @@ Email Client reads several IMAP accounts in one inbox and sends mail with rules,
 
 ### Full Video Editor
 
-Full Video Editor edits video on several tracks with titles, transitions, keyframes, effects and color grading and exports MP4. It has no plug-ins, curves or color wheels.
+Full Video Editor edits video on several tracks with titles, transitions, keyframes, effects, colour curves and colour wheels, and exports MP4. It has no plug-ins.
 
-**What's new in 1.101:** First public release.
+**What's new in 2.000:** Adds colour curves and colour wheels, and smoother playback with effects.
 
-**[Download Full-Video-Editor.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Full-Video-Editor.exe)** - version 1.101, 342 KB
+**[Download Full-Video-Editor.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Full-Video-Editor.exe)** - version 2.000, 358 KB
 
 ### Helpdesk & Ticket System
 
