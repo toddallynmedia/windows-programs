@@ -2807,11 +2807,11 @@ DOCX Batch Find & Replace finds and replaces text in many Word documents at once
 
 ### eBook Reader
 
-eBook Reader keeps a library of EPUB and PDF books with contents, bookmarks, highlights and light, sepia and dark themes. EPUB pictures are not shown and copy-protected books cannot be opened.
+eBook Reader keeps a library of EPUB and PDF books with contents, bookmarks, highlights and light, sepia and dark themes. EPUB books show their pictures and the book's own layout; copy-protected books cannot be opened.
 
-**What's new in 1.101:** First public release.
+**What's new in 2.000:** EPUB books now show their pictures and the book's own layout.
 
-**[Download eBook-Reader.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/eBook-Reader.exe)** - version 1.101, 350 KB
+**[Download eBook-Reader.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/eBook-Reader.exe)** - version 2.000, 364 KB
 
 ### Envelope & Label Printer
 
