@@ -7,7 +7,7 @@ Small programs for Windows 10 and 11. Each one is a single .exe: download it and
 
 The programs are not code-signed, so Windows may show "Windows protected your PC" the first time you run one. If you trust it, choose **More info**, then **Run anyway**. To check a download, compare it with [SHA256SUMS.txt](https://github.com/toddallynmedia/windows-programs/releases/download/programs/SHA256SUMS.txt).
 
-**472 programs**
+**497 programs**
 
 ## AI & Smart Tools
 
@@ -972,6 +972,16 @@ Unit Converter converts between units of length, weight, volume, temperature, ar
 **What's new in 1.102:** New program icon, and a Donate $1 button in the About box and along the bottom of the window.
 
 **[Download Unit-Converter.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Unit-Converter.exe)** - version 1.102, 158 KB
+
+## Company Tools
+
+### Program Tracker
+
+Program Tracker is the tool we use to keep track of our own programs, their versions, icons, checks and sign-off. It reads a folder of projects laid out the way ours is.
+
+**What's new in 1.104:** First public release.
+
+**[Download Program-Tracker.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Program-Tracker.exe)** - version 1.104, 212 KB
 
 ## Content Creator & Media Business
 
@@ -1945,6 +1955,168 @@ Similar Photo Finder finds pictures that look alike, not just exact copies: the 
 
 **[Download Similar-Photo-Finder.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Similar-Photo-Finder.exe)** - version 1.102, 228 KB
 
+## Flagship Programs (Big Projects)
+
+### 2D CAD Drafting Tool
+
+2D CAD Drafting Tool draws precise lines, shapes and dimensions with layers and snapping, opens and saves DXF and prints to scale. It has no trim, fillet, hatching or blocks.
+
+**What's new in 1.101:** First public release.
+
+**[Download 2D-CAD-Drafting-Tool.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/2D-CAD-Drafting-Tool.exe)** - version 1.101, 243 KB
+
+### All-in-One Business Suite
+
+All-in-One Business Suite keeps clients, projects and expenses together, turns unbilled hours into draft invoices and shows money in, out and owed. It is bookkeeping help, not an accounting or tax program.
+
+**What's new in 1.101:** First public release.
+
+**[Download All-in-One-Business-Suite.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/All-in-One-Business-Suite.exe)** - version 1.101, 314 KB
+
+### Database Designer
+
+Database Designer draws tables and their links, writes table scripts for SQL Server, MySQL, PostgreSQL and SQLite and reads the structure of SQLite files. Indexes, views and triggers are not covered.
+
+**What's new in 1.101:** First public release.
+
+**[Download Database-Designer.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Database-Designer.exe)** - version 1.101, 237 KB
+
+### Diagram & Flowchart Designer
+
+Diagram & Flowchart Designer draws flowcharts, org charts and network diagrams with connectors that stay attached, and saves PNG or SVG. It does not read other programs' diagram files.
+
+**What's new in 1.101:** First public release.
+
+**[Download Diagram-Flowchart-Designer.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Diagram-Flowchart-Designer.exe)** - version 1.101, 226 KB
+
+### Digital Audio Workstation
+
+Digital Audio Workstation records and arranges multi-track music with built-in instruments, drums, effects and MIDI, and exports WAV, MP3 or M4A. The instruments are simple and plug-ins are not supported.
+
+**What's new in 1.101:** First public release.
+
+**[Download Digital-Audio-Workstation.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Digital-Audio-Workstation.exe)** - version 1.101, 284 KB
+
+### Email Client
+
+Email Client reads several IMAP accounts in one inbox and sends mail with rules, signatures and search. Passwords are never saved; accounts that require a browser sign-in will not work.
+
+**What's new in 1.101:** First public release.
+
+**[Download Email-Client.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Email-Client.exe)** - version 1.101, 246 KB
+
+### Full Video Editor
+
+Full Video Editor edits video on several tracks with titles, transitions, keyframes, effects and color grading and exports MP4. It has no plug-ins, curves or color wheels.
+
+**What's new in 1.101:** First public release.
+
+**[Download Full-Video-Editor.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Full-Video-Editor.exe)** - version 1.101, 342 KB
+
+### Helpdesk & Ticket System
+
+Helpdesk & Ticket System handles tickets with queues, reply targets, ready answers and reports, and a team can share a network folder. It does not send or receive email and has no logins.
+
+**What's new in 1.101:** First public release.
+
+**[Download Helpdesk-Ticket-System.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Helpdesk-Ticket-System.exe)** - version 1.101, 242 KB
+
+### Home Media Server
+
+Home Media Server streams your music, photos and videos to phones, TVs and computers on your home network through a web page. The connection is not encrypted, so do not open it to the internet.
+
+**What's new in 1.101:** First public release.
+
+**[Download Home-Media-Server.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Home-Media-Server.exe)** - version 1.101, 213 KB
+
+### Layered Photo Editor
+
+Layered Photo Editor edits pictures with layers, masks, brushes, selections and adjustment layers and exports PNG or JPEG. It does not open PSD files or add text layers.
+
+**What's new in 1.101:** First public release.
+
+**[Download Layered-Photo-Editor.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Layered-Photo-Editor.exe)** - version 1.101, 256 KB
+
+### Lightweight IDE
+
+Lightweight IDE edits code with a project tree, find, run and build commands and a Git page. It has no step-by-step debugger or code completion, and Git must be installed separately.
+
+**What's new in 1.101:** First public release.
+
+**[Download Lightweight-IDE.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Lightweight-IDE.exe)** - version 1.101, 240 KB
+
+### Media Production Hub
+
+Media Production Hub keeps track of video and audio production files, versions and approvals and builds delivery folders. It does not edit media or send anything.
+
+**What's new in 1.101:** First public release.
+
+**[Download Media-Production-Hub.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Media-Production-Hub.exe)** - version 1.101, 246 KB
+
+### Network Operations Dashboard
+
+Network Operations Dashboard watches your devices and web pages on a map with alerts, graphs and reports while it is running. Only check equipment you have permission to check.
+
+**What's new in 1.101:** First public release.
+
+**[Download Network-Operations-Dashboard.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Network-Operations-Dashboard.exe)** - version 1.101, 246 KB
+
+### PDF Editor Suite
+
+PDF Editor Suite adds text, drawings and your signature picture to PDFs, fills forms, redacts, combines pages and saves password-protected copies, leaving the original unchanged. It covers and retypes text rather than editing it in place.
+
+**What's new in 1.101:** First public release.
+
+**[Download PDF-Editor-Suite.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/PDF-Editor-Suite.exe)** - version 1.101, 274 KB
+
+### Personal Knowledge Base
+
+Personal Knowledge Base keeps notes as ordinary text files that you link and tag, with backlinks, search, daily notes, templates and a graph of links.
+
+**What's new in 1.101:** First public release.
+
+**[Download Personal-Knowledge-Base.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Personal-Knowledge-Base.exe)** - version 1.101, 212 KB
+
+### Project Management Suite
+
+Project Management Suite plans tasks on a timeline with people, day rates, budgets and client reports for one person on one PC. It does not sync between people.
+
+**What's new in 1.101:** First public release.
+
+**[Download Project-Management-Suite.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Project-Management-Suite.exe)** - version 1.101, 253 KB
+
+### Remote Support Tool
+
+Remote Support Tool lets someone you trust view and, if you allow it, control your PC with chat and file transfer, using a one-time code over a direct connection. Only let in someone you asked for help.
+
+**What's new in 1.101:** First public release.
+
+**[Download Remote-Support-Tool.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Remote-Support-Tool.exe)** - version 1.101, 222 KB
+
+### Tabbed Terminal
+
+Tabbed Terminal runs PowerShell, Command Prompt and other consoles in tabs and split panes, with profiles and a searchable command history.
+
+**What's new in 1.101:** First public release.
+
+**[Download Tabbed-Terminal.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Tabbed-Terminal.exe)** - version 1.101, 222 KB
+
+### Todd Allyn Media Hub
+
+Todd Allyn Media Hub lists our published programs, shows which are installed or out of date and installs, updates, opens or removes them, checking each download first.
+
+**What's new in 1.102:** First public release.
+
+**[Download Todd-Allyn-Media-Hub.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Todd-Allyn-Media-Hub.exe)** - version 1.102, 200 KB
+
+### Universal Toolbox
+
+Universal Toolbox opens the Todd Allyn Media programs you have installed in tabs in one window and lets you get more from the download page. Some tools open in their own window.
+
+**What's new in 1.101:** First public release.
+
+**[Download Universal-Toolbox.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Universal-Toolbox.exe)** - version 1.101, 207 KB
+
 ## Games & Fun
 
 ### 2D Game Maker
@@ -2271,6 +2443,14 @@ USB Device Viewer lists what is plugged into USB with maker, speed, power reques
 
 ## Health, Home & Hobby
 
+### 3D Print Cost Tracker
+
+3D Print Cost Tracker records each print and works out filament, electricity, printer wear and profit, reads weight and time from slicer files and tracks what is left on each spool. Set your own cost figures.
+
+**What's new in 1.101:** First public release.
+
+**[Download 3D-Print-Cost-Tracker.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/3D-Print-Cost-Tracker.exe)** - version 1.101, 238 KB
+
 ### BMI & Body Metrics Tracker
 
 BMI & Body Metrics Tracker logs weight and measurements and charts progress toward a goal. BMI is a rough guide for adults only.
@@ -2278,6 +2458,22 @@ BMI & Body Metrics Tracker logs weight and measurements and charts progress towa
 **What's new in 1.102:** First public release.
 
 **[Download BMI-Body-Metrics-Tracker.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/BMI-Body-Metrics-Tracker.exe)** - version 1.102, 232 KB
+
+### Fuel Economy Tracker
+
+Fuel Economy Tracker logs fill-ups for your vehicles and shows fuel economy and cost per mile or kilometre with a chart. Changing units does not convert numbers already entered.
+
+**What's new in 1.102:** First public release.
+
+**[Download Fuel-Economy-Tracker.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Fuel-Economy-Tracker.exe)** - version 1.102, 232 KB
+
+### Golden Hour Calculator
+
+Golden Hour Calculator shows sunrise, sunset, golden hour and blue hour for any place and date, worked out on your PC for a flat horizon.
+
+**What's new in 1.102:** First public release.
+
+**[Download Golden-Hour-Calculator.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Golden-Hour-Calculator.exe)** - version 1.102, 204 KB
 
 ### Health Log
 
@@ -2334,6 +2530,14 @@ Photography Calculators works out depth of field, hyperfocal distance, field of 
 **What's new in 1.102:** First public release.
 
 **[Download Photography-Calculators.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Photography-Calculators.exe)** - version 1.102, 204 KB
+
+### Plant Watering Reminder
+
+Plant Watering Reminder tracks when each plant needs water and food, keeps a photo history and reminds you while it is running.
+
+**What's new in 1.102:** First public release.
+
+**[Download Plant-Watering-Reminder.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Plant-Watering-Reminder.exe)** - version 1.102, 234 KB
 
 ### Sewing & Knitting Calculator
 
