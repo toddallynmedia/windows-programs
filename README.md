@@ -1859,11 +1859,11 @@ Home Media Server streams your music, photos and videos to phones, TVs and compu
 
 ### Layered Photo Editor
 
-Layered Photo Editor edits pictures with layers, masks, brushes, selections and adjustment layers and exports PNG or JPEG. It does not open PSD files or add text layers.
+Layered Photo Editor edits pictures with layers, masks, brushes, selections, adjustment layers and editable text layers, turns layers to any angle, and opens and exports PSD files as well as PNG and JPEG. Photoshop adjustment layers and layer effects are not shown.
 
-**What's new in 1.101:** First public release.
+**What's new in 2.000:** Adds text layers, rotating a layer to any angle, and opening and saving Photoshop (PSD) files.
 
-**[Download Layered-Photo-Editor.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Layered-Photo-Editor.exe)** - version 1.101, 256 KB
+**[Download Layered-Photo-Editor.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Layered-Photo-Editor.exe)** - version 2.000, 281 KB
 
 ### Lightweight IDE
 
