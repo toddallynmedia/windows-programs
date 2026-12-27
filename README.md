@@ -1829,9 +1829,9 @@ Digital Audio Workstation records and arranges multi-track music with built-in i
 
 Email Client reads several IMAP accounts in one inbox and sends mail with rules, signatures and search. Passwords are never saved; accounts that require a browser sign-in will not work.
 
-**What's new in 1.101:** First public release.
+**What's new in 2.000:** Fixes secure connections to mail servers, adds sending on port 465 and an optional delete on the server.
 
-**[Download Email-Client.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Email-Client.exe)** - version 1.101, 246 KB
+**[Download Email-Client.exe](https://github.com/toddallynmedia/windows-programs/releases/download/programs/Email-Client.exe)** - version 2.000, 258 KB
 
 ### Full Video Editor
 
